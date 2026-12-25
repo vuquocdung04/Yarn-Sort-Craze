@@ -1,0 +1,186 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fab7a25f24d7a124aab72736f40be606, type: 3}
+  m_Name: GamePlayConfigSO
+  m_EditorClassIdentifier: Assembly-CSharp::YarnSortCraze.GamePlayConfigSO
+  columnSpacing: 1.971
+  rowSpacing: 1.86
+  frontZ: -4.38
+  advanceDuration: 0.25
+  openDuration: 0.3
+  jumpHeight: 2.5
+  jumpDuration: 0.4
+  waitScale: 0.74
+  hugeWaitScale: 0.84
+  hugeWaitOffset: 0.44
+  shiftDuration: 0.2
+  keyLength: 15
+  keyColumns: 7
+  keyTilt: 18
+  keySwayAngle: 6
+  keySwayDuration: 0.8
+  keySinkSpeed: 22
+  keyPopScale: 1.25
+  keyPopDuration: 0.18
+  keyFallDuration: 0.6
+  keyFallArc: 1.4
+  keyInsertDuration: 0.1
+  keyTurnDuration: 0.15
+  unlockDuration: 0.233
+  lockHitPunch: 0.14
+  lockBreakOffset: {x: 1.1, y: 0, z: -1.6}
+  lockBreakHeight: 1.8
+  lockBreakAngle: -110
+  lockBreakDuration: 0.5
+  lockShakeAngle: 14
+  lockShakeDuration: 0.35
+  revealDelay: 0.18
+  revealDuration: 0.26
+  revealSpin: 360
+  coverNumberPunch: 0.4
+  coverNumberDuration: 0.32
+  coverShakeAngle: 7
+  coverShakeDuration: 0.35
+  iceCrackDuration: 0.32
+  iceCrackGlow: 0.6
+  iceCrackPunch: 0.07
+  iceBreakDelay: 0.08
+  iceShardDuration: 0.45
+  iceBreakFx: {fileID: 4103843960338177042, guid: d766545647297c744bf45bf508d064dd, type: 3}
+  boxHopAngle: 11
+  boxHopDuration: 0.34
+  boxHopPunch: 0.08
+  boxOpenDelay: 0.08
+  boxOpenAngle: 95
+  boxOpenDuration: 0.3
+  boxLinger: 0.04
+  boxLeaveDuration: 0.18
+  boxOpenFx: {fileID: 3464074168619837157, guid: 8824738e495ae9f48a5ff7445ffdbaec, type: 3}
+  warningFadeDuration: 0.2
+  warningPulseDuration: 0.55
+  warningMinAlpha: 0.45
+  mergeHeight: 1.4
+  mergeDuration: 0.32
+  mergedScale: 0.92
+  reachRows: 6
+  cellsPerSecond: 14
+  speedVariation: 0.15
+  startStagger: 0.25
+  speedUpDuration: 0.35
+  threadReachDuration: 0.26
+  threadReleaseDuration: 0.3
+  threadWidth: 0.076
+  threadWave: 0.17
+  threadWaveSpeed: 5
+  threadWaveCount: 1.3
+  threadCurl: 0.7
+  threadFlow: 0.11
+  threadLooseRows: 2
+  threadGather: 0.3
+  threadBundleWidth: 0.4
+  threadSpring: 120
+  threadDamping: 9
+  threadKick: 0.35
+  threadBackDepth: 2
+  threadHugeDepth: 1
+  threadShadowOffset: {x: 0.04, y: -0.07}
+  spoolPulse: 0.06
+  spoolPulseDuration: 0.16
+  wobbleAngle: 8
+  wobblePerSecond: 3
+  finishDelay: 0.12
+  finishHeight: 2.2
+  finishDuration: 0.32
+  finishFx: {fileID: 8960496954188446371, guid: d25ad7451dc6ba44587a6b612345468b, type: 3}
+  scorePerCell: 74
+  scoreInterval: 0.34
+  scoreDenseInterval: 0.23
+  scoreLightRate: 80
+  scoreFullRate: 320
+  scoreSpread: {x: 0.1, y: 0.06}
+  scoreGather: 0.14
+  scoreHold: 0.025
+  scoreDrift: 0.08
+  scoreFlight: 0.24
+  scoreFlightScale: 0.8
+  scoreCountDuration: 0.2
+  scoreStarPop: 0.28
+  scoreStarPunch: 0.22
+  scoreColor:
+    serializedVersion: 2
+    key0: {r: 1, g: 0.839, b: 0.353, a: 1}
+    key1: {r: 1, g: 0.588, b: 0.212, a: 1}
+    key2: {r: 0.965, g: 0.373, b: 0.396, a: 0}
+    key3: {r: 0.678, g: 0.384, b: 0.941, a: 0}
+    key4: {r: 0, g: 0, b: 0, a: 0}
+    key5: {r: 0, g: 0, b: 0, a: 0}
+    key6: {r: 0, g: 0, b: 0, a: 0}
+    key7: {r: 0, g: 0, b: 0, a: 0}
+    ctime0: 0
+    ctime1: 24903
+    ctime2: 43908
+    ctime3: 53739
+    ctime4: 0
+    ctime5: 0
+    ctime6: 0
+    ctime7: 0
+    atime0: 0
+    atime1: 65535
+    atime2: 0
+    atime3: 0
+    atime4: 0
+    atime5: 0
+    atime6: 0
+    atime7: 0
+    m_Mode: 0
+    m_ColorSpace: -1
+    m_NumColorKeys: 4
+    m_NumAlphaKeys: 2
+  scoreHighlight:
+    serializedVersion: 2
+    key0: {r: 1, g: 0.945, b: 0.745, a: 1}
+    key1: {r: 1, g: 0.82, b: 0.478, a: 1}
+    key2: {r: 1, g: 0.698, b: 0.608, a: 0}
+    key3: {r: 0.906, g: 0.8, b: 1, a: 0}
+    key4: {r: 0, g: 0, b: 0, a: 0}
+    key5: {r: 0, g: 0, b: 0, a: 0}
+    key6: {r: 0, g: 0, b: 0, a: 0}
+    key7: {r: 0, g: 0, b: 0, a: 0}
+    ctime0: 0
+    ctime1: 24903
+    ctime2: 43908
+    ctime3: 53739
+    ctime4: 0
+    ctime5: 0
+    ctime6: 0
+    ctime7: 0
+    atime0: 0
+    atime1: 65535
+    atime2: 0
+    atime3: 0
+    atime4: 0
+    atime5: 0
+    atime6: 0
+    atime7: 0
+    m_Mode: 0
+    m_ColorSpace: -1
+    m_NumColorKeys: 4
+    m_NumAlphaKeys: 2
+  winCoin: 25
+  winAdMultiplier: 2
+  winDelay: 0.9
+  resultDelay: 1.5
+  streakEntries:
+  - step: 3
+    multiplier: 2
+  - step: 6
+    multiplier: 3

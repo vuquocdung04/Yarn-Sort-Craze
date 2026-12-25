@@ -2,7 +2,9 @@
 public class PathPrefabs
 {
     public const string CHEAT_BOX = "CheatBox";
+    public const string LEVEL_COMPLETE_BOX = "LevelCompleteBox";
     public const string LOSE_BOX = "LoseBox";
+    public const string MERGE_TUTORIAL_BOX = "MergeTutorialBox";
     public const string MORE_LIVES_BOX = "MoreLivesBox";
     public const string QUIT_LEVEL_BOX = "QuitLevelBox";
     public const string REWARD_BOX = "RewardBox";

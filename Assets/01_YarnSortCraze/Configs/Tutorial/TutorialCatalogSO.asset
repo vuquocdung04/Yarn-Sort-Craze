@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c3c3a2daac66584882fef4635910537, type: 3}
+  m_Name: TutorialCatalogSO
+  m_EditorClassIdentifier: Assembly-CSharp::YarnSortCraze.TutorialCatalogSO
+  tutorials:
+  - level: 1
+    showMergeRule: 0
+    columns: 02000000
+    tip: Tap a spool to collect yarn of the same color.
+  - level: 2
+    showMergeRule: 1
+    columns: 000000000100000002000000
+    tip: Tap three matching spools to merge them and collect yarn faster.

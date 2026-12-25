@@ -20,12 +20,26 @@ MonoBehaviour:
     closeOnBackdropClick: 0
     peekOnBackdropHold: 0
     peekFadeDuration: 0.15
+  - typeName: LevelCompleteBox
+    preload: 0
+    animDuration: 0.3
+    backdropAlpha: 0.965
+    closeOnBackdropClick: 0
+    peekOnBackdropHold: 0
+    peekFadeDuration: 0.15
   - typeName: LoseBox
     preload: 0
     animDuration: 0.15
     backdropAlpha: 0.85
     closeOnBackdropClick: 0
     peekOnBackdropHold: 1
+    peekFadeDuration: 0.15
+  - typeName: MergeTutorialBox
+    preload: 0
+    animDuration: 0.3
+    backdropAlpha: 0.965
+    closeOnBackdropClick: 0
+    peekOnBackdropHold: 0
     peekFadeDuration: 0.15
   - typeName: MoreLivesBox
     preload: 0

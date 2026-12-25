@@ -1,0 +1,15 @@
+GuideHand.png
+size:1004,576
+filter:Linear,Linear
+cuff
+bounds:493,261,343,311
+offsets:8,1,352,312
+finger
+bounds:761,4,238,253
+offsets:0,13,249,266
+palm
+bounds:4,157,485,415
+offsets:0,1,486,459
+shadow
+bounds:493,4,264,253
+offsets:16,35,296,296

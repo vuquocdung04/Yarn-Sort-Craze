@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae86f9628d8e3fb45a682956e37b8727, type: 3}
+  m_Name: ThemeCatalogSO
+  m_EditorClassIdentifier: Assembly-CSharp::YarnSortCraze.ThemeCatalogSO
+  themes:
+  - id: 1
+    background: {fileID: 21300000, guid: 36bf3446e4904824595c5393f7baeacb, type: 3}
+    backgroundShade: {fileID: 21300000, guid: 7b2365f7a2d390c4d973fce450e311ca, type: 3}
+    slot: {fileID: 21300000, guid: edadee495bc3c6740add92079ec07dd7, type: 3}
+    bottomBar: {fileID: 21300000, guid: 1b682ca1ee3616b47b85277d91502ccd, type: 3}
+    boosterFrame: {fileID: 21300000, guid: 8444db099d708634285be2b58e3d3aff, type: 3}
+    roundButton: {fileID: 21300000, guid: 7a9b8256b2aa8694eb0b85290bef8154, type: 3}
+  - id: 2
+    background: {fileID: 21300000, guid: 9c134d2dd4ea42745bd6a665e59df75e, type: 3}
+    backgroundShade: {fileID: 21300000, guid: 400d8dd27658e944a960597d0f409418, type: 3}
+    slot: {fileID: 21300000, guid: b1f48f2b3c6f04e46abd60741c0843c6, type: 3}
+    bottomBar: {fileID: 21300000, guid: 3537cddd3d5547945ab212ab68528f99, type: 3}
+    boosterFrame: {fileID: 21300000, guid: da1aceb4133c6df45b7ff3f4fade9751, type: 3}
+    roundButton: {fileID: 21300000, guid: 504fb1a6d59f1c342a8697a667a3f5b1, type: 3}
+  - id: 3
+    background: {fileID: 21300000, guid: bf82f0786cbe16540a326596b105bcd2, type: 3}
+    backgroundShade: {fileID: 21300000, guid: 0c8db108f7507ac41952a8be1b17b846, type: 3}
+    slot: {fileID: 21300000, guid: 86bd025606a6ce74d8cacedda3d29a42, type: 3}
+    bottomBar: {fileID: 21300000, guid: d44849c44af5fce47a6eec32808830bc, type: 3}
+    boosterFrame: {fileID: 21300000, guid: 180a86576890fec45a07eeb4efc395b0, type: 3}
+    roundButton: {fileID: 21300000, guid: 80172526e1b3bd74ab672c3f905debb1, type: 3}
+  - id: 4
+    background: {fileID: 21300000, guid: 10072be5f03a5bb41bfddea09a1cea52, type: 3}
+    backgroundShade: {fileID: 21300000, guid: ea07bb87c003f9147994e67ed31c0ba7, type: 3}
+    slot: {fileID: 21300000, guid: 83b5cf1c7f4ed36468b2da090425ec19, type: 3}
+    bottomBar: {fileID: 21300000, guid: 846c7ea2324eddc42976747050e82a6d, type: 3}
+    boosterFrame: {fileID: 21300000, guid: 708c47dee58c0a04ba2819dfe4c726c2, type: 3}
+    roundButton: {fileID: 21300000, guid: f07642c5a917edd4e98892cfce3e7406, type: 3}

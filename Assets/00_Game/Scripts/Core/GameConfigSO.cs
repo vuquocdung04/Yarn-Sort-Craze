@@ -48,5 +48,7 @@ public class GameConfigSO : ScriptableObject
 
     public int LevelTest => Mathf.Max(1, levelTest);
 
+    public void SetLevelTest(int level) => levelTest = Mathf.Max(1, level);
+
     public int CurrentLevel => Testing ? LevelTest : UseProfile.Level;
 }

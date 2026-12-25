@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0298f04f7bc766e479fd9c993f11fb13, type: 3}
+  m_Name: YarnColorCatalogSO
+  m_EditorClassIdentifier: Assembly-CSharp::YarnSortCraze.YarnColorCatalogSO
+  colors:
+  - id: black
+    color: {r: 0.16470589, g: 0.16470589, b: 0.16862746, a: 1}
+    material: {fileID: 2100000, guid: 7763384b5a101f446aadd4fd45c06d13, type: 2}
+    outlineMaterial: {fileID: 2100000, guid: da3cb783cd643b44c948b6b7009402f8, type: 2}
+  - id: blue
+    color: {r: 0.15294118, g: 0.49411765, b: 0.9372549, a: 1}
+    material: {fileID: 2100000, guid: a43710ab32c50e24aad005efcf3dec4d, type: 2}
+    outlineMaterial: {fileID: 2100000, guid: cfdddcc62a3f3414da42fec2036f98a5, type: 2}
+  - id: brown
+    color: {r: 0.38431373, g: 0.20784314, b: 0.16078432, a: 1}
+    material: {fileID: 2100000, guid: a05137c3b77957a4e84a8a671401bcf2, type: 2}
+    outlineMaterial: {fileID: 2100000, guid: e0688e0d77b6c39459ede77d64b9da8d, type: 2}
+  - id: burgundy
+    color: {r: 0.6, g: 0.11764706, b: 0.3529412, a: 1}
+    material: {fileID: 2100000, guid: fa33b8c00eb2e6d499223d5cf1e750fd, type: 2}
+    outlineMaterial: {fileID: 2100000, guid: d466d01db5bcc21479a9fbf0a2a05786, type: 2}
+  - id: cyan
+    color: {r: 0.2509804, g: 0.8235294, b: 0.972549, a: 1}
+    material: {fileID: 2100000, guid: f4ae566f4584e774fac1a8584dcf2817, type: 2}
+    outlineMaterial: {fileID: 2100000, guid: f015c58c0204c82419918606968109fd, type: 2}
+  - id: dark_green
+    color: {r: 0.043137256, g: 0.4745098, b: 0.101960786, a: 1}
+    material: {fileID: 2100000, guid: ecbf11e3f2922cf48957c9c65a2c77e6, type: 2}
+    outlineMaterial: {fileID: 2100000, guid: 32bd1c0d6f9e39a46a5c30d3e291e2c4, type: 2}
+  - id: emerald_green
+    color: {r: 0.54509807, g: 0.90588236, b: 0.2784314, a: 1}
+    material: {fileID: 2100000, guid: b71128f35b9b4fd49850c8beac2d1b35, type: 2}
+    outlineMaterial: {fileID: 2100000, guid: f170c58ca9729d848ad7e8fe2bf21d2e, type: 2}
+  - id: grayish_blue
+    color: {r: 0.3882353, g: 0.4, b: 0.6627451, a: 1}
+    material: {fileID: 2100000, guid: 3e9141fb29d2ef7429693e6fa6b71263, type: 2}
+    outlineMaterial: {fileID: 2100000, guid: ba1e013b1245f034a9ae3ead72346fc8, type: 2}
+  - id: green
+    color: {r: 0.17254902, g: 0.7921569, b: 0.49019608, a: 1}
+    material: {fileID: 2100000, guid: e8d138c77b520b440a29b3b4cdcc0b76, type: 2}
+    outlineMaterial: {fileID: 2100000, guid: 31e73146fc670c545aacc3ecfcc59bdf, type: 2}
+  - id: light_purple
+    color: {r: 0.74509805, g: 0.73333335, b: 0.9882353, a: 1}
+    material: {fileID: 2100000, guid: e339455be3b7ac9458522a8bca007815, type: 2}
+    outlineMaterial: {fileID: 2100000, guid: 0e610674d1dfc7848a12e14926646899, type: 2}
+  - id: orange
+    color: {r: 0.9764706, g: 0.4745098, b: 0.13333334, a: 1}
+    material: {fileID: 2100000, guid: 45e03a5431942a04d8bb5e710e15cdd8, type: 2}
+    outlineMaterial: {fileID: 2100000, guid: 15dc1d4c1ba83ae43b45d8a773334643, type: 2}
+  - id: rose
+    color: {r: 0.9764706, g: 0.7607843, b: 0.627451, a: 1}
+    material: {fileID: 2100000, guid: d90bf0c4f0e615943abf55548d310c70, type: 2}
+    outlineMaterial: {fileID: 2100000, guid: 23a38c514c34f934b8b1f8e5134da640, type: 2}
+  - id: pink
+    color: {r: 0.98039216, g: 0.73333335, b: 0.84705883, a: 1}
+    material: {fileID: 2100000, guid: 3fce4a3436d15c743981eb75ddb42339, type: 2}
+    outlineMaterial: {fileID: 2100000, guid: a53ac8c120628a04592d32d5ee6843c6, type: 2}
+  - id: purple
+    color: {r: 0.6901961, g: 0.42352942, b: 0.9647059, a: 1}
+    material: {fileID: 2100000, guid: c63d1447eec21f64e819fdb2b45e2102, type: 2}
+    outlineMaterial: {fileID: 2100000, guid: 5fb4f7991e5b50d41890829a3e891abc, type: 2}
+  - id: red
+    color: {r: 0.98039216, g: 0.29803923, b: 0.33333334, a: 1}
+    material: {fileID: 2100000, guid: e7410504b1c16b643a034014fbeb714b, type: 2}
+    outlineMaterial: {fileID: 2100000, guid: 45400898ab6da0e4e94f5e071042f868, type: 2}
+  - id: teal
+    color: {r: 0.73333335, g: 0.972549, b: 0.8627451, a: 1}
+    material: {fileID: 2100000, guid: 0e73c4901f247e94493f3517ae98b312, type: 2}
+    outlineMaterial: {fileID: 2100000, guid: 16a0a3b135ae2c44a83a90f1d1eced4c, type: 2}
+  - id: white
+    color: {r: 0.972549, g: 0.972549, b: 0.972549, a: 1}
+    material: {fileID: 2100000, guid: 159aced9bc5680a42b433c0012c58a99, type: 2}
+    outlineMaterial: {fileID: 2100000, guid: e0c1219f7a8f8e74eb9790c65bf892ab, type: 2}
+  - id: yellow
+    color: {r: 0.98039216, g: 0.8509804, b: 0.2509804, a: 1}
+    material: {fileID: 2100000, guid: f2525011a778c6e45a9e149d1ec05e6e, type: 2}
+    outlineMaterial: {fileID: 2100000, guid: 20a0c18fe78f53345ad98ec5eafdf0d7, type: 2}

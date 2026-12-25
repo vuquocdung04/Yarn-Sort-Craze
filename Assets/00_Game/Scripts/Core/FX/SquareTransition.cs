@@ -2,7 +2,7 @@ using DG.Tweening;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class SquareTransition : MonoBehaviour
+public class SquareTransition : SceneTransition
 {
     private static readonly int ProgressId = Shader.PropertyToID("_Progress");
     private static readonly int IsInvertId = Shader.PropertyToID("_IsInvert");
@@ -52,7 +52,7 @@ public class SquareTransition : MonoBehaviour
         if (instance != null) Destroy(instance);
     }
 
-    public void Prepare()
+    public override void Prepare()
     {
         DOTween.Kill(this);
 
@@ -62,7 +62,7 @@ public class SquareTransition : MonoBehaviour
         rawImage.raycastTarget = true;
     }
 
-    public void Hide()
+    public override void Hide()
     {
         DOTween.Kill(this);
 
@@ -74,13 +74,13 @@ public class SquareTransition : MonoBehaviour
         SetIcon(0f);
     }
 
-    public void SetCovered()
+    public override void SetCovered()
     {
         SetSquare(0f, true);
         SetIcon(1f);
     }
 
-    public async Awaitable Cover(float duration)
+    public override async Awaitable Cover(float duration)
     {
         SetIcon(0f);
 
@@ -88,7 +88,7 @@ public class SquareTransition : MonoBehaviour
         await TweenIcon(1f, iconInEase);
     }
 
-    public async Awaitable Reveal(float duration)
+    public override async Awaitable Reveal(float duration)
     {
         await TweenIcon(0f, iconOutEase);
         await TweenSquare(true, duration, revealEase);

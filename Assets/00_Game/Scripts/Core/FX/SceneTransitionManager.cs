@@ -1,6 +1,7 @@
 using System;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.Serialization;
 
 public class SceneTransitionManager : MonoBehaviour
 {
@@ -8,7 +9,7 @@ public class SceneTransitionManager : MonoBehaviour
 
     public static SceneTransitionManager Instance { get; private set; }
 
-    [SerializeField] private SquareTransition square;
+    [SerializeField, FormerlySerializedAs("square")] private SceneTransition transition;
     public float transitionDurationOut = 1f;
     public float transitionDurationIn = 1f;
     [SerializeField, Min(0f)] private float revealHoldTimeout = 10f;
@@ -25,8 +26,8 @@ public class SceneTransitionManager : MonoBehaviour
     {
         Instance = this;
 
-        if (square == null) square = FindAnyObjectByType<SquareTransition>(FindObjectsInactive.Include);
-        square.Hide();
+        if (transition == null) transition = FindAnyObjectByType<SceneTransition>(FindObjectsInactive.Include);
+        transition.Hide();
     }
 
     public void HoldReveal()
@@ -99,8 +100,8 @@ public class SceneTransitionManager : MonoBehaviour
 
     public void PrepareCovered()
     {
-        square.Prepare();
-        square.SetCovered();
+        transition.Prepare();
+        transition.SetCovered();
     }
 
     private bool IsBusy()
@@ -119,12 +120,12 @@ public class SceneTransitionManager : MonoBehaviour
 
         try
         {
-            square.Prepare();
+            transition.Prepare();
 
             if (skipOutPhase)
-                square.SetCovered();
+                transition.SetCovered();
             else
-                await square.Cover(transitionDurationOut);
+                await transition.Cover(transitionDurationOut);
 
             while (operation.progress < SceneReadyProgress)
                 await Awaitable.NextFrameAsync(destroyCancellationToken);
@@ -134,16 +135,16 @@ public class SceneTransitionManager : MonoBehaviour
             while (!operation.isDone)
                 await Awaitable.NextFrameAsync(destroyCancellationToken);
 
-            square.SetCovered();
+            transition.SetCovered();
 
             await Awaitable.NextFrameAsync(destroyCancellationToken);
             await WaitRevealHoldsAsync();
 
-            await square.Reveal(transitionDurationIn);
+            await transition.Reveal(transitionDurationIn);
         }
         finally
         {
-            if (square != null) square.Hide();
+            if (transition != null) transition.Hide();
 
             isTransitioning = false;
             revealHolds = 0;
