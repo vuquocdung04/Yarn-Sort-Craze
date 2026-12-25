@@ -1,3 +1,4 @@
+using System;
 using EventDispatcher;
 using UnityEngine;
 
@@ -10,6 +11,7 @@ namespace YarnSortCraze
         [SerializeField] private GamePlayConfigSO config;
         [SerializeField] private YarnColorCatalogSO colors;
         [SerializeField] private TutorialCatalogSO tutorials;
+        [SerializeField] private ObstacleCatalogSO obstacles;
         [SerializeField] private ThemeCatalogSO themes;
         [SerializeField] private BoosterCatalogSO boosterCatalog;
 
@@ -58,7 +60,7 @@ namespace YarnSortCraze
             puller.Init(picture, threads, waitArea, queue, pictureKeys, config, OnPulled, Win, OnStuck);
             tapInput.Init(worldCamera, queue, waitArea, OnTaken);
             InitBoosters();
-            InitTutorial();
+            InitIntro();
         }
 
         private void InitBoosters()
@@ -67,36 +69,59 @@ namespace YarnSortCraze
                 booster.Init(boosterCatalog, GameConfigSO.Instance.CurrentLevel);
         }
 
-        private void InitTutorial()
+        private void InitIntro()
         {
-            TutorialEntry tutorial = tutorials.Find(GameConfigSO.Instance.CurrentLevel);
+            int number = GameConfigSO.Instance.CurrentLevel;
+            TutorialEntry tutorial = tutorials.Find(number);
+            ObstacleEntry obstacle = FindNewObstacle(number);
+
             boosters.SetActive(tutorial == null);
-            if (tutorial == null) return;
+            if (tutorial == null && obstacle == null) return;
 
             tapInput.Locked = true;
-            ShowTutorialAsync(tutorial).Forget();
+            ShowIntroAsync(tutorial, obstacle).Forget();
         }
 
-        private async Awaitable ShowTutorialAsync(TutorialEntry tutorial)
+        private ObstacleEntry FindNewObstacle(int number)
+        {
+            bool seen = !GameConfigSO.Instance.Testing && UseProfile.ObstacleIntroLevel >= number;
+            return seen ? null : obstacles.Find(number);
+        }
+
+        private async Awaitable ShowIntroAsync(TutorialEntry tutorial, ObstacleEntry obstacle)
         {
             await Awaitable.NextFrameAsync(destroyCancellationToken);
             await AwaitableEx.WaitUntil(() => !SceneTransitionManager.Instance.IsRevealPending, destroyCancellationToken);
 
-            if (tutorial.showMergeRule) await ShowMergeRuleAsync();
+            if (obstacle != null) await ShowObstacleAsync(obstacle);
+            if (tutorial != null) await ShowTutorialAsync(tutorial);
 
-            guide = Instantiate(guidePrefab, guideLayer);
-            guide.Init(tutorial, queue);
             tapInput.Locked = false;
         }
 
-        private async Awaitable ShowMergeRuleAsync()
+        private async Awaitable ShowObstacleAsync(ObstacleEntry obstacle)
+        {
+            await ReadAsync<NewObstacleBox>((box, closed) => box.Setup(obstacle, closed));
+
+            if (!GameConfigSO.Instance.Testing) UseProfile.ObstacleIntroLevel = obstacle.level;
+        }
+
+        private async Awaitable ShowTutorialAsync(TutorialEntry tutorial)
+        {
+            if (tutorial.showMergeRule) await ReadAsync<MergeTutorialBox>((box, closed) => box.Setup(closed));
+
+            guide = Instantiate(guidePrefab, guideLayer);
+            guide.Init(tutorial, queue);
+        }
+
+        private async Awaitable ReadAsync<T>(Action<T, Action> setup) where T : BaseBox
         {
             bool reading = false;
 
-            await PopupManager.Show<MergeTutorialBox>(box =>
+            await PopupManager.Show<T>(box =>
             {
                 reading = true;
-                box.Setup(() => reading = false);
+                setup(box, () => reading = false);
             });
 
             await AwaitableEx.WaitUntil(() => !reading, destroyCancellationToken);

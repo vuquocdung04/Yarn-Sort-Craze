@@ -5,6 +5,7 @@ public static class UseProfile
     public static int Level { get => GamePrefs.Get(StringHelper.LEVEL, 1); set => GamePrefs.Set(StringHelper.LEVEL, value); }
     public static int Coin { get => GamePrefs.Get(StringHelper.COIN, 0); set => GamePrefs.Set(StringHelper.COIN, value); }
     public static int WinStreak { get => GamePrefs.Get(StringHelper.WIN_STREAK, 0); set => GamePrefs.Set(StringHelper.WIN_STREAK, value); }
+    public static int ObstacleIntroLevel { get => GamePrefs.Get(StringHelper.OBSTACLE_INTRO_LEVEL, 0); set => GamePrefs.Set(StringHelper.OBSTACLE_INTRO_LEVEL, value); }
 
     // --- SETTINGS ---
     public static bool OnMusic { get => GamePrefs.Get(StringHelper.ONOFF_MUSIC, true); set => GamePrefs.Set(StringHelper.ONOFF_MUSIC, value); }

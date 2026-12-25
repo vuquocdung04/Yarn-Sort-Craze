@@ -7,6 +7,7 @@ public class StringHelper
     public const string COIN = "CoinsAmount";
     public const string LEVEL = "Level";
     public const string WIN_STREAK = "WinStreak";
+    public const string OBSTACLE_INTRO_LEVEL = "ObstacleIntroLevel";
 
     public const string HEART = "HEART";
     public const string IS_UNLIMITER_HEART = "IS_UNLIMITER_HEART";

@@ -6,6 +6,7 @@ public class PathPrefabs
     public const string LOSE_BOX = "LoseBox";
     public const string MERGE_TUTORIAL_BOX = "MergeTutorialBox";
     public const string MORE_LIVES_BOX = "MoreLivesBox";
+    public const string NEW_OBSTACLE_BOX = "NewObstacleBox";
     public const string QUIT_LEVEL_BOX = "QuitLevelBox";
     public const string REWARD_BOX = "RewardBox";
     public const string SETTING_GAME_BOX = "SettingGameBox";

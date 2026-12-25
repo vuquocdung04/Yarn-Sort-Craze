@@ -15,6 +15,11 @@ MonoBehaviour:
   m_GroupName: Default Local Group
   m_GUID: fa7283f1faa65574a9582a862323b3f2
   m_SerializeEntries:
+  - m_GUID: 203cece6e767ddd4fa18f9ec383f6fd9
+    m_Address: NewObstacleBox
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 247865d52a6757b4eb3b25808c8a0d83
     m_Address: SettingGameBox
     m_ReadOnly: 0

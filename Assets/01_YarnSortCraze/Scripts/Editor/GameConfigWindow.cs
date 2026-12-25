@@ -27,6 +27,7 @@ namespace YarnSortCraze.EditorTools
         private const string TAB_THEME = "Màu nền";
         private const string TAB_BOOSTER = "Booster";
         private const string TAB_TUTORIAL = "Hướng dẫn";
+        private const string TAB_OBSTACLE = "Chướng ngại";
         private const float BUTTON_HEIGHT = 28f;
         private const float THUMB = 92f;
 
@@ -54,6 +55,10 @@ namespace YarnSortCraze.EditorTools
         [ShowInInspector, HideLabel, InlineEditor(InlineEditorObjectFieldModes.CompletelyHidden)]
         private TutorialCatalogSO tutorials;
 
+        [TabGroup(TAB, TAB_OBSTACLE), PropertyOrder(6)]
+        [ShowInInspector, HideLabel, InlineEditor(InlineEditorObjectFieldModes.CompletelyHidden)]
+        private ObstacleCatalogSO obstacles;
+
         [MenuItem("Tools/Yarn Sort Craze/Game Config")]
         private static void Open()
         {
@@ -70,6 +75,7 @@ namespace YarnSortCraze.EditorTools
             themes = FindAsset<ThemeCatalogSO>();
             boosters = FindAsset<BoosterCatalogSO>();
             tutorials = FindAsset<TutorialCatalogSO>();
+            obstacles = FindAsset<ObstacleCatalogSO>();
             LoadLevels();
         }
 
@@ -130,7 +136,10 @@ namespace YarnSortCraze.EditorTools
                 int saved = UseProfile.Level;
                 int edited = Mathf.Max(1, EditorGUILayout.DelayedIntField(new GUIContent("Level đã lưu", "Tiến trình thật của người chơi trên máy này."), saved));
                 if (GUILayout.Button("Về 1", GUILayout.Width(60f))) edited = 1;
-                if (edited != saved) UseProfile.Level = edited;
+                if (edited == saved) return;
+
+                UseProfile.Level = edited;
+                UseProfile.ObstacleIntroLevel = edited - 1;
             }
         }
 

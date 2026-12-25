@@ -48,6 +48,13 @@ MonoBehaviour:
     closeOnBackdropClick: 0
     peekOnBackdropHold: 0
     peekFadeDuration: 0.15
+  - typeName: NewObstacleBox
+    preload: 0
+    animDuration: 0.3
+    backdropAlpha: 0.965
+    closeOnBackdropClick: 0
+    peekOnBackdropHold: 0
+    peekFadeDuration: 0.15
   - typeName: QuitLevelBox
     preload: 1
     animDuration: 0.15
