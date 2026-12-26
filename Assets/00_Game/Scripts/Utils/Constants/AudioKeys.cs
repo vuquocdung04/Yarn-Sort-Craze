@@ -5,24 +5,58 @@
 
 public static class AudioKeys
 {
+    public const string BOX_OPEN = "BoxOpen";
     public const string CLICK = "Click";
     public const string COINS = "Coins";
+    public const string COIN_LAND = "CoinLand";
+    public const string COIN_SPAWN = "CoinSpawn";
+    public const string FIREWORK_EXPLODE = "FireworkExplode";
+    public const string FIREWORK_WHISTLE = "FireworkWhistle";
+    public const string HARD_LEVEL = "HardLevel";
+    public const string ICE_BREAK = "IceBreak";
+    public const string LEVEL_COMPLETE = "LevelComplete";
+    public const string LEVEL_FAILED = "LevelFailed";
+    public const string LOCK_OPEN = "LockOpen";
     public const string MAIN_MENU_MUSIC_COVER_2 = "Main Menu Music (Cover) 2";
+    public const string MUSIC_LEVEL = "MusicLevel";
+    public const string MYSTERY_REVEAL = "MysteryReveal";
     public const string NORMAL_LEVEL_MUSIC_COVER_1 = "Normal Level Music (Cover) 1";
+    public const string PICK_SPOOL = "PickSpool";
     public const string SFX_LOSE = "sfx-Lose";
     public const string SFX_REWARD_GIFTBOX = "sfx-RewardGiftbox";
     public const string SFX_WIN = "sfx-Win";
+    public const string SPOOL_BLOCKED = "SpoolBlocked";
+    public const string SPOOL_DONE = "SpoolDone";
+    public const string SPOOL_MERGE = "SpoolMerge";
     public const string TOAST = "Toast";
+    public const string YARN_PULL = "YarnPull";
 
     public static readonly string[] All =
     {
+        BOX_OPEN,
         CLICK,
         COINS,
+        COIN_LAND,
+        COIN_SPAWN,
+        FIREWORK_EXPLODE,
+        FIREWORK_WHISTLE,
+        HARD_LEVEL,
+        ICE_BREAK,
+        LEVEL_COMPLETE,
+        LEVEL_FAILED,
+        LOCK_OPEN,
         MAIN_MENU_MUSIC_COVER_2,
+        MUSIC_LEVEL,
+        MYSTERY_REVEAL,
         NORMAL_LEVEL_MUSIC_COVER_1,
+        PICK_SPOOL,
         SFX_LOSE,
         SFX_REWARD_GIFTBOX,
         SFX_WIN,
+        SPOOL_BLOCKED,
+        SPOOL_DONE,
+        SPOOL_MERGE,
         TOAST,
+        YARN_PULL,
     };
 }

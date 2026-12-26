@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using DG.Tweening;
 using UnityEngine;
 
 public class AudioManager : MonoBehaviour
@@ -6,6 +7,7 @@ public class AudioManager : MonoBehaviour
     public static AudioManager Instance { get; private set; }
 
     public AudioSource asBg;
+    [SerializeField] private float musicFadeDuration = 1.5f;
 
     [Header("SFX Pooling")]
     public GameObject sfxPrefab;
@@ -17,6 +19,8 @@ public class AudioManager : MonoBehaviour
     private Dictionary<string, AudioEntry> audioLookup;
     private Dictionary<string, float> lastPlayTimes = new();
     private float currentSfxVolume = 1f;
+    private float musicFade = 1f;
+    private Tween musicFadeTween;
 
     public void Init()
     {
@@ -48,6 +52,12 @@ public class AudioManager : MonoBehaviour
             }
         }
     }
+
+    public static void Sfx(string key)
+    {
+        if (Instance != null && !string.IsNullOrEmpty(key)) Instance.PlaySfx(key);
+    }
+
     public void PlaySfx(string key) => PlaySfxInternal(key, null);
 
     public void PlaySfx(string key, float pitch) => PlaySfxInternal(key, pitch);
@@ -127,6 +137,11 @@ public class AudioManager : MonoBehaviour
             return;
         }
 
+        musicFadeTween?.Kill();
+        SetMusicFade(1f);
+
+        if (asBg.isPlaying && asBg.clip != null && config.variants != null && config.variants.Contains(asBg.clip)) return;
+
         var clip = config.GetRandomClip();
         if (clip == null) return;
 
@@ -135,6 +150,14 @@ public class AudioManager : MonoBehaviour
         asBg.pitch = 1f;
         asBg.Play();
     }
+
+    public void StopMusic()
+    {
+        musicFadeTween?.Kill();
+        musicFadeTween = DOVirtual.Float(musicFade, 0f, musicFadeDuration, SetMusicFade)
+            .SetEase(Ease.OutQuad).SetUpdate(true).SetLink(gameObject).OnComplete(asBg.Stop);
+    }
+
     public void ToggleSound() => SetSound(!UseProfile.OnSound);
     public void ToggleMusic() => SetMusic(!UseProfile.OnMusic);
 
@@ -150,9 +173,15 @@ public class AudioManager : MonoBehaviour
         ApplyMusicVolume();
     }
 
+    private void SetMusicFade(float fade)
+    {
+        musicFade = fade;
+        ApplyMusicVolume();
+    }
+
     private void ApplyMusicVolume()
     {
-        asBg.volume = UseProfile.OnMusic ? 0.65f : 0f;
+        asBg.volume = UseProfile.OnMusic ? 0.65f * musicFade : 0f;
     }
 
     private void ApplySoundVolume()

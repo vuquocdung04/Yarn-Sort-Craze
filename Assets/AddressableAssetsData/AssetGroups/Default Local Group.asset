@@ -15,6 +15,11 @@ MonoBehaviour:
   m_GroupName: Default Local Group
   m_GUID: fa7283f1faa65574a9582a862323b3f2
   m_SerializeEntries:
+  - m_GUID: 04b76b2cece9ae24b824da1766c52bbd
+    m_Address: BuyBoosterBox
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 203cece6e767ddd4fa18f9ec383f6fd9
     m_Address: NewObstacleBox
     m_ReadOnly: 0
@@ -22,6 +27,11 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 247865d52a6757b4eb3b25808c8a0d83
     m_Address: SettingGameBox
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3b51bfca35b063d4287a769f6ed918f2
+    m_Address: LevelFailedBox
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
@@ -60,8 +70,28 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b0c13a3ea7666a449b64197bc2cea34c
+    m_Address: ReviveBox
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b7e7143bf5c0a0d499e4f6d0d6b1d5d1
+    m_Address: BoosterUnlockBox
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c205375d16d5c8b4f831d8e2381a4fab
     m_Address: LevelCompleteBox
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c708e0881e0132f4089c4f99bbe441f5
+    m_Address: LanguageBox
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fad1393a8396f7f4fb3624f3892d94db
+    m_Address: ExtraSlotBox
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0

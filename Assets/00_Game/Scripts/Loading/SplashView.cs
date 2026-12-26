@@ -22,6 +22,7 @@ public class SplashView : MonoBehaviour
     [SerializeField] private TMP_Text txtLoading;
     [SerializeField] private float dotInterval = 0.35f;
 
+    private LocalizedTMP loadingText;
     private string label;
     private int dotCount;
 
@@ -41,7 +42,8 @@ public class SplashView : MonoBehaviour
             ? LocalizationManager.Get(LocalizationKeys.UI_LOADING).TrimEnd('.')
             : txtLoading.text.TrimEnd('.');
         dotCount = 0;
-        txtLoading.text = label;
+        loadingText = LocalizedTMP.Bind(txtLoading);
+        loadingText.SetText(label);
 
         DOVirtual.DelayedCall(dotInterval, UpdateDot).SetLoops(-1).SetTarget(this).SetUpdate(true);
     }
@@ -49,7 +51,7 @@ public class SplashView : MonoBehaviour
     private void UpdateDot()
     {
         dotCount = (dotCount + 1) % (MaxDot + 1);
-        txtLoading.text = label + new string('.', dotCount);
+        loadingText.SetText(label + new string('.', dotCount));
     }
 
     private void PlayIcon()

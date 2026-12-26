@@ -5,7 +5,28 @@
 
 public static class LocalizationKeys
 {
+    public const string BOOSTER_MAGNET = "Booster.Magnet";
+    public const string BOOSTER_MAGNET_DES = "Booster.MagnetDes";
+    public const string BOOSTER_REMOVE = "Booster.Remove";
+    public const string BOOSTER_REMOVE_DES = "Booster.RemoveDes";
+    public const string BOOSTER_SHUFFLE = "Booster.Shuffle";
+    public const string BOOSTER_SHUFFLE_DES = "Booster.ShuffleDes";
+    public const string BOOSTER_UNLOCKED = "Booster.Unlocked";
+    public const string EXTRA_SLOT_DES = "ExtraSlot.Des";
+    public const string EXTRA_SLOT_TITLE = "ExtraSlot.Title";
     public const string KEY_UI = "Key.UI";
+    public const string OBSTACLE_BOX = "Obstacle.Box";
+    public const string OBSTACLE_BOX_DES = "Obstacle.BoxDes";
+    public const string OBSTACLE_ICE = "Obstacle.Ice";
+    public const string OBSTACLE_ICE_DES = "Obstacle.IceDes";
+    public const string OBSTACLE_LOCK = "Obstacle.Lock";
+    public const string OBSTACLE_LOCK_DES = "Obstacle.LockDes";
+    public const string OBSTACLE_MYSTERY = "Obstacle.Mystery";
+    public const string OBSTACLE_MYSTERY_DES = "Obstacle.MysteryDes";
+    public const string REVIVE_BUTTON = "Revive.Button";
+    public const string REVIVE_CLEAR = "Revive.Clear";
+    public const string REVIVE_DES = "Revive.Des";
+    public const string REVIVE_TITLE = "Revive.Title";
     public const string STAT_COMBO_TIME = "stat.combo_time";
     public const string STAT_EXTRA_SLOT = "stat.extra_slot";
     public const string STAT_FREE_BOOSTER = "stat.free_booster";
@@ -14,6 +35,13 @@ public static class LocalizationKeys
     public const string STAT_STAR_CHANCE = "stat.star_chance";
     public const string TOAST_HEART_FULL = "Toast.HeartFull";
     public const string TOAST_HEART_UNLIMITED = "Toast.HeartUnlimited";
+    public const string TOAST_MAGNET_HUGE = "Toast.MagnetHuge";
+    public const string TOAST_NOT_ENOUGH_COINS = "Toast.NotEnoughCoins";
+    public const string TOAST_UNLOCK_AT_LEVEL = "Toast.UnlockAtLevel";
+    public const string TUTORIAL_MERGE = "Tutorial.Merge";
+    public const string TUTORIAL_MERGE_RULE = "Tutorial.MergeRule";
+    public const string TUTORIAL_TAP_SPOOL = "Tutorial.TapSpool";
+    public const string TUTORIAL_TITLE = "Tutorial.Title";
     public const string UI_ARE_YOU_SURE = "UI.AreYouSure";
     public const string UI_ARE_YOU_SURE_DES = "UI.AreYouSureDes";
     public const string UI_BIG_BUNDLE = "UI.BigBundle";
@@ -26,6 +54,8 @@ public static class LocalizationKeys
     public const string UI_CLAIM = "UI.Claim";
     public const string UI_CLAIMX2 = "UI.Claimx2";
     public const string UI_COMINGSOON = "UI.Comingsoon";
+    public const string UI_CONFIRM = "UI.Confirm";
+    public const string UI_CONTINUE = "UI.Continue";
     public const string UI_DAILY = "UI.Daily";
     public const string UI_DAILY_LOGIN = "UI.DailyLogin";
     public const string UI_DAILY_REWARD = "UI.DailyReward";
@@ -36,6 +66,7 @@ public static class LocalizationKeys
     public const string UI_FRANCE = "UI.France";
     public const string UI_FREE = "UI.Free";
     public const string UI_GETFULL = "UI.Getfull";
+    public const string UI_GET_AMOUNT = "UI.GetAmount";
     public const string UI_GOLD_BUNDLE = "UI.GoldBundle";
     public const string UI_GREAT_BUNDLE = "UI.GreatBundle";
     public const string UI_HEART_MAX = "UI.HeartMax";
@@ -43,6 +74,7 @@ public static class LocalizationKeys
     public const string UI_ICELAND = "UI.Iceland";
     public const string UI_JAPAN = "UI.Japan";
     public const string UI_KOREA = "UI.Korea";
+    public const string UI_LANGUAGE_NAME = "UI.LanguageName";
     public const string UI_LANGUGE = "UI.Languge";
     public const string UI_LD_DES1 = "UI.Ld_des1";
     public const string UI_LD_DES2 = "UI.Ld_des2";
@@ -50,6 +82,7 @@ public static class LocalizationKeys
     public const string UI_LEAVE = "UI.Leave";
     public const string UI_LEVEL = "UI.Level";
     public const string UI_LEVEL_LB = "UI.LevelLB";
+    public const string UI_LEVEL_SHORT = "UI.LevelShort";
     public const string UI_LEVEL_TO_UNLOCK = "UI.LevelToUnlock";
     public const string UI_LOADING = "UI.Loading";
     public const string UI_LOCK = "UI.Lock";
@@ -74,6 +107,7 @@ public static class LocalizationKeys
     public const string UI_REMOVE_BANNER = "UI.Remove Banner";
     public const string UI_RESTART = "UI.Restart";
     public const string UI_RESTORE = "UI.Restore";
+    public const string UI_RETRY = "UI.Retry";
     public const string UI_SAVE = "UI.Save";
     public const string UI_SETTINGS = "UI.Settings";
     public const string UI_SHOP = "UI.Shop";
@@ -95,7 +129,28 @@ public static class LocalizationKeys
 
     public static readonly string[] All =
     {
+        BOOSTER_MAGNET,
+        BOOSTER_MAGNET_DES,
+        BOOSTER_REMOVE,
+        BOOSTER_REMOVE_DES,
+        BOOSTER_SHUFFLE,
+        BOOSTER_SHUFFLE_DES,
+        BOOSTER_UNLOCKED,
+        EXTRA_SLOT_DES,
+        EXTRA_SLOT_TITLE,
         KEY_UI,
+        OBSTACLE_BOX,
+        OBSTACLE_BOX_DES,
+        OBSTACLE_ICE,
+        OBSTACLE_ICE_DES,
+        OBSTACLE_LOCK,
+        OBSTACLE_LOCK_DES,
+        OBSTACLE_MYSTERY,
+        OBSTACLE_MYSTERY_DES,
+        REVIVE_BUTTON,
+        REVIVE_CLEAR,
+        REVIVE_DES,
+        REVIVE_TITLE,
         STAT_COMBO_TIME,
         STAT_EXTRA_SLOT,
         STAT_FREE_BOOSTER,
@@ -104,6 +159,13 @@ public static class LocalizationKeys
         STAT_STAR_CHANCE,
         TOAST_HEART_FULL,
         TOAST_HEART_UNLIMITED,
+        TOAST_MAGNET_HUGE,
+        TOAST_NOT_ENOUGH_COINS,
+        TOAST_UNLOCK_AT_LEVEL,
+        TUTORIAL_MERGE,
+        TUTORIAL_MERGE_RULE,
+        TUTORIAL_TAP_SPOOL,
+        TUTORIAL_TITLE,
         UI_ARE_YOU_SURE,
         UI_ARE_YOU_SURE_DES,
         UI_BIG_BUNDLE,
@@ -116,6 +178,8 @@ public static class LocalizationKeys
         UI_CLAIM,
         UI_CLAIMX2,
         UI_COMINGSOON,
+        UI_CONFIRM,
+        UI_CONTINUE,
         UI_DAILY,
         UI_DAILY_LOGIN,
         UI_DAILY_REWARD,
@@ -126,6 +190,7 @@ public static class LocalizationKeys
         UI_FRANCE,
         UI_FREE,
         UI_GETFULL,
+        UI_GET_AMOUNT,
         UI_GOLD_BUNDLE,
         UI_GREAT_BUNDLE,
         UI_HEART_MAX,
@@ -133,6 +198,7 @@ public static class LocalizationKeys
         UI_ICELAND,
         UI_JAPAN,
         UI_KOREA,
+        UI_LANGUAGE_NAME,
         UI_LANGUGE,
         UI_LD_DES1,
         UI_LD_DES2,
@@ -140,6 +206,7 @@ public static class LocalizationKeys
         UI_LEAVE,
         UI_LEVEL,
         UI_LEVEL_LB,
+        UI_LEVEL_SHORT,
         UI_LEVEL_TO_UNLOCK,
         UI_LOADING,
         UI_LOCK,
@@ -164,6 +231,7 @@ public static class LocalizationKeys
         UI_REMOVE_BANNER,
         UI_RESTART,
         UI_RESTORE,
+        UI_RETRY,
         UI_SAVE,
         UI_SETTINGS,
         UI_SHOP,

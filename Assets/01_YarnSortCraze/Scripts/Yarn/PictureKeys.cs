@@ -83,7 +83,7 @@ namespace YarnSortCraze
 
         private void Drop(PictureKey key)
         {
-            if (queue.TryClaimLock(key.transform.position.x, out Spool locked)) key.FallTo(locked.KeySlot, locked.HitLock, () => queue.Unlock(locked));
+            if (queue.TryClaimLock(key.transform.position.x, out SpoolLock padlock)) key.FallTo(padlock.KeySlot, padlock.Hit, () => queue.Unlock(padlock));
             else key.gameObject.SetActive(false);
         }
     }

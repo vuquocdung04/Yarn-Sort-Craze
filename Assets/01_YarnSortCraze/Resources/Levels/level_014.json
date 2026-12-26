@@ -132,181 +132,292 @@
   "OOOOKKPPPPPPPKKKKKKKKKKKKWWWKKKNNNNNNNNNNNNNKKNNNNNNNNNNNNNKKOOOOOOOOOOOOOOOOOOO",
   "OOOOKKPPPPPPPPKKKKKKKKKKKWWWKKNNNNNNNNNNNNNNKNNNNNNNNNNNNNNKKOOOOOOOOOOOOOOOOOOW"
  ],
- "stripeRows": 5,
+ "stripeRows": 1,
  "stripes": [
-  "OOOOOOOO",
-  "OOOOOOOO",
-  "OOOOOOOO",
-  "OOOOOOOO",
-  "OOOOOOOO",
-  "OOOOOOOO",
-  "KKKKKKKK",
-  "KKKKKKKK",
-  "KKKKKKKK",
-  "KKKKKKKK",
-  "KKKKKKKK",
-  "KKKKKKKK",
-  "SSSSSSSS",
-  "SSSSSSSS",
-  "SSSSSSSS",
-  "PPPPPPPP",
-  "PPPPPPPP",
-  "PPPPPPPP",
-  "PPPPPPPP",
-  "MMMMMMMM",
-  "MMMMMMMM",
-  "MMMMMMMM",
-  "CCCCCCCC",
-  "CCCCCCCC"
+  "LLLLLLLLLLLLLLLLLLLLLLLLLLLNNNNNNNNNNNNNNNNWWWWWWWWWWWWWWWWWRRRRRRRRRRRRRRRRRRRR",
+  "LLLLLLLLLLLLLLLLLLLLLLLLLLLNNNNNNNNNNNNNNNNWWWWWWWWWWWWWWWWWRRRRRRRRRRRRRRRRRRRR",
+  "LLLLLLLLLLLLLLLLLLLLLLLLLLLNNNNNNNNNNNNNNNWWWWWWWWWWWWWWWWWWRRRRRRRRRRRRRRRRRRRR",
+  "LLLLLLLLLLLLLLLLLLLLLLLLLLNNNNNNNNNNNNNNNNWWWWWWWWWWWWWWWWWRRRRRRRRRRRRRRRRRRRRR",
+  "LLLLLLLLLLLLLLLLLLLLLLLLLLNNNNNNNNNNNNNNNNWWWWWWWWWWWWWWWWWRRRRRRRRRRRRRRRRRRRRR",
+  "OOOOOOOOOOOOOOOOOOOOOPPPPPPPPPPPPPKKKKKKKKKKKKKKKKKKKKKKPPPPPPPPPPPPPPLLLLLLLLLL",
+  "OOOOOOOOOOOOOOOOOOOOPPPPPPPPPPPPPPKKKKKKKKKKKKKKKKKKKKKKPPPPPPPPPPPPPLLLLLLLLLLL",
+  "OOOOOOOOOOOOOOOOOOOOPPPPPPPPPPPPPPKKKKKKKKKKKKKKKKKKKKKKPPPPPPPPPPPPPLLLLLLLLLLL",
+  "OOOOOOOOOOOOOOOOOOOOPPPPPPPPPPPPPKKKKKKKKKKKKKKKKKKKKKKKPPPPPPPPPPPPPLLLLLLLLLLL",
+  "OOOOOOOOOOOOOOOOOOOOPPPPPPPPPPPPPKKKKKKKKKKKKKKKKKKKKKKPPPPPPPPPPPPPPLLLLLLLLLLL",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "K",
+  "K",
+  "K",
+  "K",
+  "K",
+  "K",
+  "K",
+  "K",
+  "K",
+  "K",
+  "K",
+  "K",
+  "K",
+  "K",
+  "K",
+  "K",
+  "K",
+  "K",
+  "K",
+  "K",
+  "K",
+  "K",
+  "K",
+  "K",
+  "K",
+  "K",
+  "K",
+  "K",
+  "K",
+  "K",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C"
  ],
  "columns": [
   {
    "spools": [
     {
+     "color": "brown",
+     "count": 500
+    },
+    {
+     "color": "orange",
+     "count": 800,
+     "ice": 3
+    },
+    {
+     "color": "black",
+     "count": 400
+    },
+    {
+     "color": "red",
+     "count": 200
+    },
+    {
+     "color": "orange",
+     "count": 600
+    },
+    {
+     "color": "rose",
+     "count": 400
+    },
+    {
+     "color": "black",
+     "count": 500
+    },
+    {
+     "color": "light_purple",
+     "count": 500
+    },
+    {
+     "color": "light_purple",
+     "count": 200
+    }
+   ]
+  },
+  {
+   "spools": [
+    {
      "color": "orange",
      "count": 800
     },
     {
      "color": "black",
-     "count": 800,
-     "ice": 5
+     "count": 1000,
+     "huge": true
     },
     {
-     "color": "white",
-     "count": 114
+     "color": "orange",
+     "count": 500
+    },
+    {
+     "color": "orange",
+     "count": 600
+    },
+    {
+     "color": "black",
+     "count": 800
     },
     {
      "color": "rose",
+     "count": 600
+    },
+    {
+     "color": "orange",
+     "count": 200
+    },
+    {
+     "color": "rose",
+     "count": 300
+    }
+   ]
+  },
+  {
+   "spools": [
+    {
+     "color": "black",
+     "count": 600
+    },
+    {
+     "hugeTail": true
+    },
+    {
+     "color": "light_purple",
+     "count": 500
+    },
+    {
+     "color": "black",
      "count": 800,
      "ice": 15
     },
     {
+     "color": "rose",
+     "count": 800
+    },
+    {
      "color": "pink",
-     "count": 400
+     "count": 600
     },
     {
      "color": "cyan",
-     "count": 400
+     "count": 600
     },
     {
-     "color": "rose",
-     "count": 400
-    },
-    {
-     "color": "orange",
-     "count": 400
+     "color": "cyan",
+     "count": 200
     }
    ]
   },
   {
    "spools": [
     {
+     "color": "orange",
+     "count": 500
+    },
+    {
+     "color": "rose",
+     "count": 600
+    },
+    {
      "color": "black",
-     "count": 800
+     "count": 500
+    },
+    {
+     "color": "white",
+     "count": 200,
+     "ice": 6
     },
     {
      "color": "orange",
-     "count": 800
+     "count": 600
+    },
+    {
+     "color": "orange",
+     "count": 400
     },
     {
      "color": "emerald_green",
-     "count": 13,
-     "ice": 5
-    },
-    {
-     "color": "cyan",
-     "count": 400
-    },
-    {
-     "color": "black",
-     "count": 800
-    },
-    {
-     "color": "light_purple",
-     "count": 400
-    },
-    {
-     "color": "brown",
-     "count": 21
-    },
-    {
-     "color": "rose",
-     "count": 166
-    }
-   ]
-  },
-  {
-   "spools": [
-    {
-     "color": "orange",
-     "count": 800
-    },
-    {
-     "color": "light_purple",
-     "count": 800,
-     "ice": 5
-    },
-    {
-     "color": "black",
-     "count": 800
-    },
-    {
-     "color": "orange",
-     "count": 800
-    },
-    {
-     "color": "orange",
-     "count": 800
-    },
-    {
-     "color": "black",
-     "count": 400
-    },
-    {
-     "color": "orange",
-     "count": 400
-    },
-    {
-     "color": "black",
-     "count": 289
-    }
-   ]
-  },
-  {
-   "spools": [
-    {
-     "color": "brown",
-     "count": 400
-    },
-    {
-     "color": "rose",
-     "count": 800,
-     "ice": 5
+     "count": 200
     },
     {
      "color": "pink",
-     "count": 800,
-     "ice": 10
-    },
-    {
-     "color": "red",
-     "count": 98
+     "count": 600
     },
     {
      "color": "black",
-     "count": 400
-    },
-    {
-     "color": "black",
-     "count": 400
-    },
-    {
-     "color": "rose",
-     "count": 400
-    },
-    {
-     "color": "orange",
-     "count": 99
+     "count": 200
     }
    ]
   }

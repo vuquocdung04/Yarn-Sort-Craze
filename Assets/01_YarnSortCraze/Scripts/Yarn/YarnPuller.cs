@@ -23,15 +23,17 @@ namespace YarnSortCraze
         private SpoolQueue queue;
         private PictureKeys keys;
         private GamePlayConfigSO config;
-        private Action<int, Vector3> onPulled;
+        private Action<int> onPulled;
         private Action onCleared;
         private Action onStuck;
         private Pull[] pulls;
         private int cellsLeft;
         private bool running;
 
+        public bool Paused { get; set; }
+
         public void Init(YarnPicture yarnPicture, YarnThreads yarnThreads, WaitArea area, SpoolQueue spoolQueue, PictureKeys pictureKeys,
-            GamePlayConfigSO gamePlayConfig, Action<int, Vector3> pulled, Action cleared, Action stuck)
+            GamePlayConfigSO gamePlayConfig, Action<int> pulled, Action cleared, Action stuck)
         {
             picture = yarnPicture;
             threads = yarnThreads;
@@ -45,6 +47,20 @@ namespace YarnSortCraze
             pulls = new Pull[picture.Width];
             cellsLeft = picture.TotalCells;
             running = true;
+        }
+
+        public void Revive(int count)
+        {
+            waitArea.Revive(count, config.reviveSpeed, queue);
+            running = true;
+        }
+
+        public void Boost(Spool spool, float speed)
+        {
+            spool.Boost(speed);
+
+            for (int column = 0; column < pulls.Length; column++)
+                if (pulls[column].Spool == spool) pulls[column].Speed *= speed;
         }
 
         public void Retarget(Spool from, Spool to)
@@ -61,7 +77,7 @@ namespace YarnSortCraze
 
         private void Update()
         {
-            if (pulls != null) Tick(Time.deltaTime);
+            if (pulls != null && !Paused) Tick(Time.deltaTime);
         }
 
         public void Tick(float deltaTime)
@@ -71,22 +87,18 @@ namespace YarnSortCraze
             keys.Tick(deltaTime);
             if (!running) return;
 
+            waitArea.RefreshReach(picture);
+            int reach = waitArea.Reach;
             int pulled = 0;
-            float columnSum = 0f;
-            float rowSum = 0f;
             bool pulling = false;
 
             for (int column = 0; column < pulls.Length; column++)
             {
                 ref Pull pull = ref pulls[column];
-                if (pull.Spool == null && !TryBegin(column, ref pull)) continue;
+                if (pull.Spool == null && !TryBegin(column, reach, ref pull)) continue;
 
                 pulling = true;
-                int row = pull.Row;
-                int cells = Advance(column, ref pull, deltaTime);
-                pulled += cells;
-                columnSum += column * cells;
-                rowSum += row * cells;
+                pulled += Advance(column, ref pull, deltaTime);
             }
 
             picture.Apply();
@@ -94,7 +106,7 @@ namespace YarnSortCraze
             if (pulled > 0)
             {
                 cellsLeft -= pulled;
-                onPulled(pulled, picture.GetPoint(columnSum / pulled, rowSum / pulled));
+                onPulled(pulled);
             }
 
             if (cellsLeft <= 0)
@@ -109,14 +121,14 @@ namespace YarnSortCraze
             }
         }
 
-        private bool TryBegin(int column, ref Pull pull)
+        private bool TryBegin(int column, int reach, ref Pull pull)
         {
-            for (int row = 0; row < config.reachRows; row++)
+            for (int row = 0; row < reach; row++)
             {
                 YarnColorEntry color = picture.GetCell(column, row);
-                if (color == null || !waitArea.HasColor(color)) continue;
+                if (color == null || !waitArea.HasColor(color, row)) continue;
 
-                int cells = waitArea.Reserve(color, picture.GetRun(column, row), out Spool spool);
+                int cells = waitArea.Reserve(color, row, picture.GetRun(column, row), out Spool spool);
                 if (cells == 0) continue;
 
                 Begin(column, row, cells, color, spool, ref pull);
@@ -131,10 +143,11 @@ namespace YarnSortCraze
             pull.Spool = spool;
             pull.Row = row;
             pull.Cells = cells;
-            float wait = (0.5f * threads.GetDistance(column, spool.Core) + 0.5f * UnityEngine.Random.value) * config.startStagger;
+            float boost = spool.PullSpeed;
+            float wait = (0.5f * threads.GetDistance(column, spool.Core) + 0.5f * UnityEngine.Random.value) * config.startStagger / boost;
             pull.Thread = threads.Begin(column, row, spool, color.color, cells, wait);
-            pull.Delay = config.threadReachDuration + wait;
-            pull.Speed = config.cellsPerSecond * (1f + UnityEngine.Random.Range(-config.speedVariation, config.speedVariation));
+            pull.Delay = config.threadReachDuration / boost + wait;
+            pull.Speed = config.cellsPerSecond * boost * (1f + UnityEngine.Random.Range(-config.speedVariation, config.speedVariation));
             pull.Progress = 0f;
             pull.Time = 0f;
         }

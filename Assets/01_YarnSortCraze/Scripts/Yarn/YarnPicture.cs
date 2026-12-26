@@ -102,6 +102,27 @@ namespace YarnSortCraze
             return end - row;
         }
 
+        public int FindReach(YarnColorEntry color, int wanted)
+        {
+            for (int row = 0; row < Height; row++)
+                for (int column = 0; column < Width; column++)
+                    if (GetCell(column, row) == color && --wanted <= 0) return row + 1;
+
+            return Height;
+        }
+
+        public int CountColor(YarnColorEntry color, int rows)
+        {
+            int count = 0;
+            for (int row = 0; row < Mathf.Min(rows, Height); row++)
+                for (int column = 0; column < Width; column++)
+                    if (GetCell(column, row) == color) count++;
+
+            return count;
+        }
+
+        public float ClampToView(float row) => Mathf.Min(row, viewRows);
+
         public int RemoveAt(int column, int row)
         {
             int before = counts[column];

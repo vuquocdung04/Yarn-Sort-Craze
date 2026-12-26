@@ -13,6 +13,20 @@ MonoBehaviour:
   m_Name: PopupCatalogSO
   m_EditorClassIdentifier: Assembly-CSharp::PopupCatalogSO
   popups:
+  - typeName: BoosterUnlockBox
+    preload: 0
+    animDuration: 0.3
+    backdropAlpha: 0.965
+    closeOnBackdropClick: 0
+    peekOnBackdropHold: 0
+    peekFadeDuration: 0.15
+  - typeName: BuyBoosterBox
+    preload: 0
+    animDuration: 0.3
+    backdropAlpha: 0.965
+    closeOnBackdropClick: 0
+    peekOnBackdropHold: 0
+    peekFadeDuration: 0.15
   - typeName: CheatBox
     preload: 0
     animDuration: 0.15
@@ -20,7 +34,21 @@ MonoBehaviour:
     closeOnBackdropClick: 0
     peekOnBackdropHold: 0
     peekFadeDuration: 0.15
+  - typeName: ExtraSlotBox
+    preload: 0
+    animDuration: 0.3
+    backdropAlpha: 0.965
+    closeOnBackdropClick: 0
+    peekOnBackdropHold: 0
+    peekFadeDuration: 0.15
   - typeName: LevelCompleteBox
+    preload: 0
+    animDuration: 0.3
+    backdropAlpha: 0.965
+    closeOnBackdropClick: 0
+    peekOnBackdropHold: 0
+    peekFadeDuration: 0.15
+  - typeName: LevelFailedBox
     preload: 0
     animDuration: 0.3
     backdropAlpha: 0.965
@@ -32,7 +60,7 @@ MonoBehaviour:
     animDuration: 0.15
     backdropAlpha: 0.85
     closeOnBackdropClick: 0
-    peekOnBackdropHold: 1
+    peekOnBackdropHold: 0
     peekFadeDuration: 0.15
   - typeName: MergeTutorialBox
     preload: 0
@@ -62,6 +90,13 @@ MonoBehaviour:
     closeOnBackdropClick: 0
     peekOnBackdropHold: 0
     peekFadeDuration: 0.15
+  - typeName: ReviveBox
+    preload: 0
+    animDuration: 0.3
+    backdropAlpha: 0.965
+    closeOnBackdropClick: 0
+    peekOnBackdropHold: 1
+    peekFadeDuration: 0.15
   - typeName: RewardBox
     preload: 0
     animDuration: 0.3
@@ -81,5 +116,12 @@ MonoBehaviour:
     animDuration: 0.15
     backdropAlpha: 0.5
     closeOnBackdropClick: 0
+    peekOnBackdropHold: 0
+    peekFadeDuration: 0.15
+  - typeName: LanguageBox
+    preload: 0
+    animDuration: 0.15
+    backdropAlpha: 0.95
+    closeOnBackdropClick: 1
     peekOnBackdropHold: 0
     peekFadeDuration: 0.15

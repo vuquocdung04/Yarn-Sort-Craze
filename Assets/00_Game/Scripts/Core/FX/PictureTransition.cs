@@ -12,13 +12,30 @@ public class PictureTransition : SceneTransition
     [SerializeField] private Ease coverEase = Ease.OutQuad;
     [SerializeField] private Ease revealEase = Ease.InOutQuad;
 
+    [Header("Loading Bar")]
+    [SerializeField] private LoadingBar loadingBar;
+    [SerializeField, Range(0f, 1f)] private float coverProgress = 0.6f;
+    [SerializeField, Min(0f)] private float minFillDuration = 0.25f;
+
     private float coveredTime;
 
     private void OnDestroy() => DOTween.Kill(this);
 
+    public override void Init()
+    {
+        if (loadingBar != null) loadingBar.Init();
+        base.Init();
+    }
+
+    public override void SetLoaded()
+    {
+        if (loadingBar != null) loadingBar.Show(1f);
+    }
+
     public override void Prepare()
     {
         DOTween.Kill(this);
+        if (loadingBar != null) loadingBar.Show(0f);
 
         Rect rect = picture.sprite.rect;
         fitter.aspectRatio = rect.width / rect.height;
@@ -45,13 +62,22 @@ public class PictureTransition : SceneTransition
 
     public override async Awaitable Cover(float duration)
     {
+        if (loadingBar != null) loadingBar.Fill(coverProgress, duration);
         await Fade(1f, duration, coverEase);
         coveredTime = Time.unscaledTime;
     }
 
     public override async Awaitable Reveal(float duration)
     {
-        await AwaitableEx.WaitRealtimeAsync(coveredTime + minShowDuration - Time.unscaledTime, destroyCancellationToken);
+        float hold = coveredTime + minShowDuration - Time.unscaledTime;
+
+        if (loadingBar != null && loadingBar.Progress < 1f)
+        {
+            hold = Mathf.Max(hold, minFillDuration);
+            loadingBar.Fill(1f, hold);
+        }
+
+        await AwaitableEx.WaitRealtimeAsync(hold, destroyCancellationToken);
         await Fade(0f, duration, revealEase);
     }
 

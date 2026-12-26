@@ -8,6 +8,8 @@ public class StringHelper
     public const string LEVEL = "Level";
     public const string WIN_STREAK = "WinStreak";
     public const string OBSTACLE_INTRO_LEVEL = "ObstacleIntroLevel";
+    public const string BOOSTER_COUNT = "BoosterCount_";
+    public const string BOOSTER_OPENED = "BoosterOpened_";
 
     public const string HEART = "HEART";
     public const string IS_UNLIMITER_HEART = "IS_UNLIMITER_HEART";

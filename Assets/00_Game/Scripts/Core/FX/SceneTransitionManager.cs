@@ -27,7 +27,7 @@ public class SceneTransitionManager : MonoBehaviour
         Instance = this;
 
         if (transition == null) transition = FindAnyObjectByType<SceneTransition>(FindObjectsInactive.Include);
-        transition.Hide();
+        transition.Init();
     }
 
     public void HoldReveal()
@@ -121,6 +121,7 @@ public class SceneTransitionManager : MonoBehaviour
         try
         {
             transition.Prepare();
+            if (operation.progress >= SceneReadyProgress) transition.SetLoaded();
 
             if (skipOutPhase)
                 transition.SetCovered();

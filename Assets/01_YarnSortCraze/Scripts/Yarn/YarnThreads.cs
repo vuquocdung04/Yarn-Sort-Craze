@@ -168,7 +168,7 @@ namespace YarnSortCraze
             float column = thread.Column + 0.2f * Mathf.Sin(phase * Mathf.PI);
             float row = thread.Row + thread.LooseRows + 0.35f + 0.25f * Mathf.Cos(phase * Mathf.PI * 2f);
 
-            Vector2 start = ToPlane(picture.GetPoint(column, row) - origin);
+            Vector2 start = ToPlane(picture.GetPoint(column, picture.ClampToView(row)) - origin);
             Vector2 rail = ToPlane(picture.GetPoint(thread.Column, -1.5f) - origin);
 
             float lane = thread.Column / (picture.Width - 1f) - 0.5f;

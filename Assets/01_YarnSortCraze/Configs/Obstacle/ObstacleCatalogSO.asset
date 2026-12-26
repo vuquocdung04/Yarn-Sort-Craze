@@ -13,20 +13,19 @@ MonoBehaviour:
   m_Name: ObstacleCatalogSO
   m_EditorClassIdentifier: Assembly-CSharp::YarnSortCraze.ObstacleCatalogSO
   obstacles:
-  - level: 6
+  - level: 5
     picture: {fileID: 21300000, guid: 1542944a9546c4b47b25db6c58403878, type: 3}
-    title: Lock
-    description: Locked spools need a key! Clear the yarn under the key to drop it.
+    titleKey: Obstacle.Lock
+    descriptionKey: Obstacle.LockDes
   - level: 9
     picture: {fileID: 21300000, guid: 4442aa0a373d2134f93ecd40bb8de45c, type: 3}
-    title: Mystery Spool
-    description: Mystery spools reveal their color when they reach the front row!
+    titleKey: Obstacle.Mystery
+    descriptionKey: Obstacle.MysteryDes
   - level: 13
     picture: {fileID: 21300000, guid: 568e3bd0c0f407b4e8e88bd85c09ec12, type: 3}
-    title: Ice
-    description: Move the number of spools shown to melt the ice!
-  - level: 18
+    titleKey: Obstacle.Ice
+    descriptionKey: Obstacle.IceDes
+  - level: 17
     picture: {fileID: 21300000, guid: 4e6e48fd72ebeda4aa43706e09624936, type: 3}
-    title: Box
-    description: A spool is hiding in the box! Move the number of spools shown to
-      open it.
+    titleKey: Obstacle.Box
+    descriptionKey: Obstacle.BoxDes

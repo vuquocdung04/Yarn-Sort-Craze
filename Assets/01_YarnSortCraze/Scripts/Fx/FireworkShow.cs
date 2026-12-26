@@ -50,6 +50,7 @@ namespace YarnSortCraze
 
         private FireworkRocket Launch(Cue cue)
         {
+            AudioManager.Sfx(AudioKeys.FIREWORK_WHISTLE);
             FireworkRocket rocket = SimplePool2.Spawn(rocketPrefab, GetPoint(cue.launch), Quaternion.identity);
             rocket.Init(area.lossyScale.x);
 
@@ -61,6 +62,7 @@ namespace YarnSortCraze
 
         private void Burst(Cue cue)
         {
+            AudioManager.Sfx(AudioKeys.FIREWORK_EXPLODE);
             ParticleFx burst = SimplePool2.Spawn(burstPrefab, GetPoint(cue.apex), burstPrefab.transform.rotation);
             burst.transform.localScale = Vector3.one * (area.lossyScale.x * burstPixelsPerUnit * cue.size);
             burst.PlayPooled();

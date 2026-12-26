@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using Sirenix.OdinInspector;
 using UnityEngine;
 
 namespace YarnSortCraze
@@ -10,8 +11,8 @@ namespace YarnSortCraze
         [Tooltip("Level đầu tiên có chướng ngại này. Bảng giới thiệu mở khi vào level đó.")]
         [Min(1)] public int level = 1;
         public Sprite picture;
-        public string title;
-        [TextArea] public string description;
+        [ValueDropdown("@LocalizationKeys.All")] public string titleKey;
+        [ValueDropdown("@LocalizationKeys.All")] public string descriptionKey;
     }
 
     [CreateAssetMenu(menuName = "Yarn Sort Craze/Obstacle/Obstacle Catalog", fileName = "ObstacleCatalogSO")]

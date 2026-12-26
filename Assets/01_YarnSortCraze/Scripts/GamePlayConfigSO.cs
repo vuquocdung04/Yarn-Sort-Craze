@@ -20,9 +20,24 @@ namespace YarnSortCraze
         public float advanceDuration = 0.25f;
         public float openDuration = 0.3f;
 
+        [Header("Tap Spool")]
+        [Tooltip("Độ lún của cuộn khi chạm vào.")]
+        [Range(0f, 0.5f)] public float pressSquash = 0.22f;
+        public float pressDuration = 0.06f;
+        public ParticleFx tapFx;
+        [Tooltip("Độ lún của cuộn khi chạm vào mà chưa lấy được.")]
+        [Range(0f, 0.5f)] public float rejectSquash = 0.12f;
+        public float rejectAngle = 14f;
+        public float rejectDuration = 0.36f;
+
         [Header("Jump To Wait Area")]
         public float jumpHeight = 2.5f;
-        public float jumpDuration = 0.4f;
+        public float jumpDuration = 0.36f;
+        [Range(0f, 0.5f)] public float jumpStretch = 0.16f;
+        public float jumpTilt = 12f;
+        [Range(0f, 0.5f)] public float landSquash = 0.26f;
+        public float landDuration = 0.32f;
+        public float slotPunch = 0.12f;
         public float waitScale = 0.74f;
         public float hugeWaitScale = 0.84f;
         public float hugeWaitOffset = 0.44f;
@@ -43,10 +58,11 @@ namespace YarnSortCraze
         public float keyTurnDuration = 0.15f;
         public float unlockDuration = 0.233f;
         public float lockHitPunch = 0.14f;
-        public Vector3 lockBreakOffset = new(1.1f, 0f, -1.6f);
-        public float lockBreakHeight = 1.8f;
-        public float lockBreakAngle = -110f;
-        public float lockBreakDuration = 0.5f;
+        public Vector3 lockOffset = new(0f, 0.7f, -0.16f);
+        public float lockPopScale = 1.15f;
+        public float lockPopDuration = 0.08f;
+        public float lockVanishDuration = 0.18f;
+        public Material lockShadow;
         public float lockShakeAngle = 14f;
         public float lockShakeDuration = 0.35f;
 
@@ -98,6 +114,7 @@ namespace YarnSortCraze
         public float speedUpDuration = 0.35f;
         public float threadReachDuration = 0.26f;
         public float threadReleaseDuration = 0.3f;
+        public float pullSoundInterval = 0.5f;
 
         [Header("Thread")]
         public float threadWidth = 0.076f;
@@ -134,7 +151,7 @@ namespace YarnSortCraze
         public float scoreDenseInterval = 0.23f;
         public float scoreLightRate = 80f;
         public float scoreFullRate = 320f;
-        public Vector2 scoreSpread = new(0.1f, 0.06f);
+        public Vector2 scoreSpread = new(0.07f, 0.012f);
         public float scoreGather = 0.14f;
         public float scoreHold = 0.025f;
         public float scoreDrift = 0.08f;
@@ -150,7 +167,34 @@ namespace YarnSortCraze
         public int winCoin = 25;
         public int winAdMultiplier = 2;
         public float winDelay = 0.9f;
-        public float resultDelay = 1.5f;
+        public float loseDelay = 0.3f;
+        [Tooltip("Badge hết nước đi đứng yên bao lâu rồi mới mở popup.")]
+        public float outOfMovesHold = 0.6f;
+
+        [Header("Revive")]
+        [Min(0)] public int reviveCoinPrice = 900;
+        [Min(1)] public int reviveCoinSpools = 2;
+        [Min(1)] public int reviveAdSpools = 1;
+        [Min(1f)] public float reviveSpeed = 4f;
+
+        [Header("Extra Slot")]
+        [Min(0)] public int extraSlotPrice = 900;
+        public float extraSlotPopDuration = 0.35f;
+
+        [Header("Booster")]
+        [Tooltip("Tốc độ quấn len của cuộn được Cuốn nhanh hoặc Nam châm chọn, so với bình thường.")]
+        [Min(1f)] public float boosterSpeed = 4f;
+        [Tooltip("Chỗ cuộn được Cuốn nhanh đứng quấn len.")]
+        public Vector3 removePoint = new(-0.9f, 2.2f, -4.6f);
+        [Tooltip("Số cuộn nằm sẵn trong khay ở level mở khoá Nam châm.")]
+        [Range(0, 2)] public int magnetIntroSpools = 2;
+        [Range(0f, 1f)] public float pickDim = 0.6f;
+        public float pickFadeDuration = 0.2f;
+        public float shuffleDuration = 1.1f;
+        public float shuffleHeight = 2.4f;
+        public float shuffleRadius = 2.4f;
+        [Min(0)] public int shuffleTurns = 1;
+        [Min(1)] public int shuffleRows = 5;
 
         [Header("Win Streak")]
         public StreakEntry[] streakEntries =

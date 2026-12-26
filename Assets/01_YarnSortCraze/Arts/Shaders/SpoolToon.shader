@@ -11,6 +11,7 @@ Shader "YarnSortCraze/SpoolToon"
         _OutlineWidth ("Outline Width", Range(0, 0.2)) = 0
         _OutlineDepth ("Outline Depth", Range(0, 1)) = 0
         _UvMoveSpeed ("UV Scroll", Float) = 0
+        _Dim ("Dim", Range(0, 1)) = 0
     }
 
     SubShader
@@ -34,6 +35,7 @@ Shader "YarnSortCraze/SpoolToon"
             float _OutlineWidth;
             float _OutlineDepth;
             float _UvMoveSpeed;
+            half _Dim;
         CBUFFER_END
 
         struct Attributes
@@ -76,7 +78,7 @@ Shader "YarnSortCraze/SpoolToon"
                 half shade1 = saturate((_ShadeParams.x - halfLambert) / max(_ShadeParams.y, 0.001));
                 half shade2 = saturate((_ShadeParams.z - halfLambert) / max(_ShadeParams.w, 0.001));
                 half3 tint = lerp(_Color.rgb, lerp(_Shade1.rgb, _Shade2.rgb, shade2), shade1);
-                return half4(albedo * tint, 1);
+                return half4(albedo * tint * (1 - _Dim), 1);
             }
             ENDHLSL
         }
@@ -105,7 +107,7 @@ Shader "YarnSortCraze/SpoolToon"
             half4 Frag(Varyings input) : SV_Target
             {
                 clip(_OutlineWidth - 0.0001);
-                return half4(_OutlineColor.rgb, 1);
+                return half4(_OutlineColor.rgb * (1 - _Dim), 1);
             }
             ENDHLSL
         }

@@ -111,6 +111,7 @@ public class LevelCompleteBox : BaseBox
         title.AnimationState.SetAnimation(0, appearAnimation, false);
         title.AnimationState.AddAnimation(0, idleAnimation, true, 0f);
         fireworks.Play();
+        AudioManager.Sfx(AudioKeys.LEVEL_COMPLETE);
 
         spin = flare.rectTransform.DORotate(new Vector3(0f, 0f, -360f), 360f / flareDegreesPerSecond, RotateMode.FastBeyond360)
             .SetEase(Ease.Linear).SetLoops(-1).SetLink(gameObject);

@@ -12,14 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 12a65e260967c474a8c5ba83cb8564f4, type: 3}
   m_Name: AudioCatalogSO
   m_EditorClassIdentifier: 
-  audioFolder: Assets/00_Game/Core/LoadingScene/Audio
   audioConfigs:
   - key: Click
     variants:
-    - {fileID: 8300000, guid: 50745de1a97e9144a9d756ba0ea81804, type: 3}
+    - {fileID: 8300000, guid: 0b79bb133102a3041bf4fd55a14b3612, type: 3}
     volume: 1
-    minPitch: 0.7
-    maxPitch: 1.1
+    minPitch: 1
+    maxPitch: 1
   - key: Main Menu Music (Cover) 2
     variants:
     - {fileID: 8300000, guid: e332c7cae8fa9d8498b92a76697fe83d, type: 3}
@@ -64,3 +63,105 @@ MonoBehaviour:
     volume: 1
     minPitch: 0.7
     maxPitch: 1.1
+  - key: MusicLevel
+    variants:
+    - {fileID: 8300000, guid: 4accab89b2c0a7c4da8be2bccc18b0b5, type: 3}
+    volume: 1
+    minPitch: 1
+    maxPitch: 1
+  - key: PickSpool
+    variants:
+    - {fileID: 8300000, guid: ac5fad49fc0317e468aa391bb027e222, type: 3}
+    volume: 1
+    minPitch: 1
+    maxPitch: 1
+  - key: SpoolBlocked
+    variants:
+    - {fileID: 8300000, guid: 7335a2afaf183b945a7a4970327de814, type: 3}
+    volume: 1
+    minPitch: 1
+    maxPitch: 1
+  - key: YarnPull
+    variants:
+    - {fileID: 8300000, guid: b6942e2c2ba707e4fa59f4b673a7bc2b, type: 3}
+    volume: 0.45
+    minPitch: 1
+    maxPitch: 1
+  - key: SpoolDone
+    variants:
+    - {fileID: 8300000, guid: e8e24e781590e734bbe51c1ac2097fb3, type: 3}
+    volume: 1
+    minPitch: 1
+    maxPitch: 1
+  - key: SpoolMerge
+    variants:
+    - {fileID: 8300000, guid: a564b5e287d0de842aad47490dda9911, type: 3}
+    volume: 1
+    minPitch: 1
+    maxPitch: 1
+  - key: LockOpen
+    variants:
+    - {fileID: 8300000, guid: 8f0d9610c9b054c46b5577fd376f8d94, type: 3}
+    volume: 1
+    minPitch: 1
+    maxPitch: 1
+  - key: IceBreak
+    variants:
+    - {fileID: 8300000, guid: 6ee2e9c4cf4396440a298dcccc82c1d2, type: 3}
+    volume: 1
+    minPitch: 1
+    maxPitch: 1
+  - key: BoxOpen
+    variants:
+    - {fileID: 8300000, guid: 0457309e3e3e4f54ab3bf510581731d5, type: 3}
+    volume: 1
+    minPitch: 1
+    maxPitch: 1
+  - key: MysteryReveal
+    variants:
+    - {fileID: 8300000, guid: 1593b1a85cd2ed341a4dd4e8fa6e4ca5, type: 3}
+    volume: 1
+    minPitch: 1
+    maxPitch: 1
+  - key: HardLevel
+    variants:
+    - {fileID: 8300000, guid: de1ab9879d3f5d04496914efc9023f19, type: 3}
+    volume: 1
+    minPitch: 1
+    maxPitch: 1
+  - key: LevelComplete
+    variants:
+    - {fileID: 8300000, guid: 6592751a6c40ce9488a7fcc284bb8158, type: 3}
+    volume: 1
+    minPitch: 1
+    maxPitch: 1
+  - key: LevelFailed
+    variants:
+    - {fileID: 8300000, guid: e232f8ee63954894d9985f3b830adf6b, type: 3}
+    volume: 1
+    minPitch: 1
+    maxPitch: 1
+  - key: FireworkWhistle
+    variants:
+    - {fileID: 8300000, guid: 9812bf828ff0c9549a9ab5cee9b96f91, type: 3}
+    volume: 1
+    minPitch: 1
+    maxPitch: 1
+  - key: FireworkExplode
+    variants:
+    - {fileID: 8300000, guid: be3e790d88f7d654a838b7daa09a054c, type: 3}
+    volume: 1
+    minPitch: 1
+    maxPitch: 1
+  - key: CoinSpawn
+    variants:
+    - {fileID: 8300000, guid: fdb4638b5803aa3478cc94b53aafb967, type: 3}
+    volume: 1
+    minPitch: 1
+    maxPitch: 1
+  - key: CoinLand
+    variants:
+    - {fileID: 8300000, guid: 6ec308336a71739489ca4df5a5751ac9, type: 3}
+    volume: 1
+    minPitch: 1
+    maxPitch: 1

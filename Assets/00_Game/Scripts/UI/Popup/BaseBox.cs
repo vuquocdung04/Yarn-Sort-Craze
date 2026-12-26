@@ -14,6 +14,8 @@ public abstract class BaseBox : MonoBehaviour
     [SerializeField] protected CanvasGroup canvasGroup;
     [SerializeField] protected List<Button> closeButtons = new();
 
+    private GraphicRaycaster[] _raycasters;
+    private UIPopupFeel _feel;
     private PopupEntry _setting;
     private CancellationTokenSource _animCts;
     private Tween _peekTween;
@@ -37,7 +39,10 @@ public abstract class BaseBox : MonoBehaviour
         if (_bootstrapped) return;
         _bootstrapped = true;
 
+        _raycasters = GetComponentsInChildren<GraphicRaycaster>(true);
+        _feel = GetComponent<UIPopupFeel>();
         canvasGroup.SetCanvasState(false, 0f);
+        SetRaycast(false);
 
         for (int i = 0; i < closeButtons.Count; i++)
         {
@@ -95,11 +100,14 @@ public abstract class BaseBox : MonoBehaviour
         }
 
         CancelPeek();
+        SetRaycast(false);
         RunClose(anim, notifyStack).Forget();
     }
 
     private async Awaitable RunShow(IPopupAnim anim, bool instant)
     {
+        SetRaycast(true);
+        if (_feel != null) _feel.Play();
         await PlayShow(anim, instant, RestartAnim());
     }
 
@@ -145,6 +153,7 @@ public abstract class BaseBox : MonoBehaviour
     private void FinishClose(bool notifyStack)
     {
         canvasGroup.SetCanvasState(false, 0f);
+        StopFeel();
 
         if (notifyStack)
         {
@@ -160,6 +169,8 @@ public abstract class BaseBox : MonoBehaviour
         CancelAnim();
         CancelPeek();
         canvasGroup.SetCanvasState(false, 0f);
+        SetRaycast(false);
+        StopFeel();
     }
 
     internal void Resume()
@@ -211,6 +222,16 @@ public abstract class BaseBox : MonoBehaviour
     }
 
     // ========== HELPERS ==========
+    private void StopFeel()
+    {
+        if (_feel != null) _feel.Stop();
+    }
+
+    private void SetRaycast(bool on)
+    {
+        foreach (GraphicRaycaster raycaster in _raycasters) raycaster.enabled = on;
+    }
+
     private CancellationToken RestartAnim()
     {
         CancelAnim();

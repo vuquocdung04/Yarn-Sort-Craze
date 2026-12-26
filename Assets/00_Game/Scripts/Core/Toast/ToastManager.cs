@@ -46,7 +46,7 @@ public class ToastManager : MonoBehaviour
         if (_activeTweens.TryGetValue(txt, out var old))
             old.tween?.Kill();
 
-        txt.text = toastName;
+        LocalizedTMP.Bind(txt).SetText(toastName);
         audioManager.PlaySfx(AudioKeys.TOAST);
 
         var rect = txt.rectTransform;

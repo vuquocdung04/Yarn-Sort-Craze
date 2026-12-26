@@ -17,8 +17,19 @@ MonoBehaviour:
   frontZ: -4.38
   advanceDuration: 0.25
   openDuration: 0.3
+  pressSquash: 0.22
+  pressDuration: 0.06
+  tapFx: {fileID: 5892140449176754036, guid: e2268bf3c423c894cb2051d9854d378a, type: 3}
+  rejectSquash: 0.12
+  rejectAngle: 14
+  rejectDuration: 0.36
   jumpHeight: 2.5
-  jumpDuration: 0.4
+  jumpDuration: 0.36
+  jumpStretch: 0.16
+  jumpTilt: 12
+  landSquash: 0.26
+  landDuration: 0.32
+  slotPunch: 0.12
   waitScale: 0.74
   hugeWaitScale: 0.84
   hugeWaitOffset: 0.44
@@ -37,10 +48,11 @@ MonoBehaviour:
   keyTurnDuration: 0.15
   unlockDuration: 0.233
   lockHitPunch: 0.14
-  lockBreakOffset: {x: 1.1, y: 0, z: -1.6}
-  lockBreakHeight: 1.8
-  lockBreakAngle: -110
-  lockBreakDuration: 0.5
+  lockOffset: {x: 0, y: 0.7, z: -0.16}
+  lockPopScale: 1.15
+  lockPopDuration: 0.08
+  lockVanishDuration: 0.18
+  lockShadow: {fileID: 2100000, guid: 009fff605ccbab8488bde2477fef1862, type: 2}
   lockShakeAngle: 14
   lockShakeDuration: 0.35
   revealDelay: 0.18
@@ -78,6 +90,7 @@ MonoBehaviour:
   speedUpDuration: 0.35
   threadReachDuration: 0.26
   threadReleaseDuration: 0.3
+  pullSoundInterval: 0.5
   threadWidth: 0.076
   threadWave: 0.17
   threadWaveSpeed: 5
@@ -106,7 +119,7 @@ MonoBehaviour:
   scoreDenseInterval: 0.23
   scoreLightRate: 80
   scoreFullRate: 320
-  scoreSpread: {x: 0.1, y: 0.06}
+  scoreSpread: {x: 0.07, y: 0.012}
   scoreGather: 0.14
   scoreHold: 0.025
   scoreDrift: 0.08
@@ -178,7 +191,24 @@ MonoBehaviour:
   winCoin: 25
   winAdMultiplier: 2
   winDelay: 0.9
-  resultDelay: 1.5
+  loseDelay: 0.3
+  outOfMovesHold: 0.6
+  reviveCoinPrice: 900
+  reviveCoinSpools: 2
+  reviveAdSpools: 1
+  reviveSpeed: 4
+  extraSlotPrice: 900
+  extraSlotPopDuration: 0.35
+  boosterSpeed: 4
+  removePoint: {x: -0.9, y: 2.2, z: -4.6}
+  magnetIntroSpools: 2
+  pickDim: 0.6
+  pickFadeDuration: 0.2
+  shuffleDuration: 1.1
+  shuffleHeight: 2.4
+  shuffleRadius: 2.4
+  shuffleTurns: 1
+  shuffleRows: 5
   streakEntries:
   - step: 3
     multiplier: 2

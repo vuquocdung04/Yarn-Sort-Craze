@@ -124,60 +124,182 @@
   "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
   "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
  ],
- "stripeRows": 5,
+ "stripeRows": 1,
  "stripes": [
-  "TTTTTTTT",
-  "TTTTTTTT",
-  "TTTTTTTT",
-  "TTTTTTTT",
-  "TTTTTTTT",
-  "YYYYYYYY",
-  "YYYYYYYY",
-  "YYYYYYYY",
-  "YYYYYYYY",
-  "YYYYYYYY",
-  "YYYYYYYY",
-  "RRRRRRRR",
-  "RRRRRRRR",
-  "RRRRRRRR",
-  "RRRRRRRR",
-  "RRRRRRRR",
-  "WWWWWWWW",
-  "WWWWWWWW",
-  "WWWWWWWW",
-  "WWWWWWWW",
-  "WWWWWWWW",
-  "WWWWWWWW",
-  "TTTTTTTT",
-  "TTTTTTTT",
-  "YYYYYYYY",
-  "YYYYYYYY",
-  "YYYYYYYY",
-  "RRRRRRRR",
-  "RRRRRRRR",
-  "WWWWWWWW"
+  "KKKKKKKKKKKKKKKKKKBBBTTTTTTTTTTTKKKKKKKKKKKKKKKKKOWWWWWWWWWWWWWWWNNNNNNNNNNNNNNN",
+  "KKKKKKKKKKKKKKKKKBBBTTTTTTTTTTTTKKKKKKKKKKKKKKKKKWWWWWWWWWWWWWWWWNNNNNNNNNNNNNNN",
+  "KKKKKKKKKKKKKKKKKBBBTTTTTTTTTTTTKKKKKKKKKKKKKKKKKWWWWWWWWWWWWWWWWNNNNNNNNNNNNNNN",
+  "KKKKKKKKKKKKKKKKKBBBTTTTTTTTTTTKKKKKKKKKKKKKKKKKOWWWWWWWWWWWWWWWWNNNNNNNNNNNNNNN",
+  "KKKKKKKKKKKKKKKKKBBBTTTTTTTTTTTKKKKKKKKKKKKKKKKKOWWWWWWWWWWWWWWWWNNNNNNNNNNNNNNN",
+  "YYYYYYYYYYYYYYYRRRRRRRRRRRRRRRRRRTTTTTTTTTTTTTTTRRRRRRRRRRRRRRRRRRYYYYYYYYYYYYYY",
+  "YYYYYYYYYYYYYYYRRRRRRRRRRRRRRRRRRTTTTTTTTTTTTTTRRRRRRRRRRRRRRRRRRRYYYYYYYYYYYYYY",
+  "YYYYYYYYYYYYYYRRRRRRRRRRRRRRRRRRRTTTTTTTTTTTTTTRRRRRRRRRRRRRRRRRRRYYYYYYYYYYYYYY",
+  "YYYYYYYYYYYYYYRRRRRRRRRRRRRRRRRRTTTTTTTTTTTTTTTRRRRRRRRRRRRRRRRRRYYYYYYYYYYYYYYY",
+  "YYYYYYYYYYYYYYRRRRRRRRRRRRRRRRRRTTTTTTTTTTTTTTTRRRRRRRRRRRRRRRRRRYYYYYYYYYYYYYYY",
+  "T",
+  "T",
+  "T",
+  "T",
+  "T",
+  "T",
+  "T",
+  "T",
+  "T",
+  "T",
+  "T",
+  "T",
+  "T",
+  "T",
+  "T",
+  "T",
+  "T",
+  "T",
+  "T",
+  "T",
+  "T",
+  "T",
+  "T",
+  "T",
+  "T",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "T",
+  "T",
+  "T",
+  "T",
+  "T",
+  "T",
+  "T",
+  "T",
+  "T",
+  "T",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W"
  ],
  "columns": [
   {
    "spools": [
     {
      "color": "brown",
-     "count": 125
+     "count": 200
     },
     {
      "color": "orange",
-     "count": 197
+     "count": 200
     },
     {
      "color": "yellow",
-     "count": 800
-    },
-    {
-     "color": "yellow",
-     "count": 800
-    },
-    {
-     "color": "red",
      "count": 800
     },
     {
@@ -189,12 +311,20 @@
      "count": 800
     },
     {
-     "color": "yellow",
-     "count": 356
+     "color": "teal",
+     "count": 400
     },
     {
-     "color": "white",
-     "count": 321
+     "color": "yellow",
+     "count": 500
+    },
+    {
+     "color": "black",
+     "count": 200
+    },
+    {
+     "color": "yellow",
+     "count": 400
     }
    ]
   },
@@ -213,28 +343,28 @@
      "count": 400
     },
     {
-     "color": "white",
-     "count": 400
-    },
-    {
      "color": "burgundy",
-     "count": 185
+     "count": 200
     },
     {
-     "color": "black",
-     "count": 29
+     "color": "yellow",
+     "count": 800
     },
     {
      "color": "teal",
      "count": 400
     },
     {
-     "color": "yellow",
+     "color": "white",
      "count": 400
     },
     {
+     "color": "white",
+     "count": 800
+    },
+    {
      "color": "red",
-     "count": 217
+     "count": 300
     }
    ]
   },
@@ -246,11 +376,11 @@
      "huge": true
     },
     {
-     "color": "white",
+     "color": "red",
      "count": 400
     },
     {
-     "color": "white",
+     "color": "red",
      "count": 800
     },
     {
@@ -259,7 +389,7 @@
     },
     {
      "color": "teal",
-     "count": 400
+     "count": 300
     },
     {
      "color": "yellow",
@@ -267,7 +397,7 @@
     },
     {
      "color": "red",
-     "count": 400
+     "count": 500
     },
     {
      "color": "teal",
@@ -281,7 +411,7 @@
      "hugeTail": true
     },
     {
-     "color": "red",
+     "color": "white",
      "count": 400
     },
     {
@@ -305,8 +435,8 @@
      "count": 800
     },
     {
-     "color": "teal",
-     "count": 170
+     "color": "white",
+     "count": 400
     }
    ]
   }

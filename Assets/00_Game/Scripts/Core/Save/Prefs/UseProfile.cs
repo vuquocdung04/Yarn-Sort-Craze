@@ -7,6 +7,12 @@ public static class UseProfile
     public static int WinStreak { get => GamePrefs.Get(StringHelper.WIN_STREAK, 0); set => GamePrefs.Set(StringHelper.WIN_STREAK, value); }
     public static int ObstacleIntroLevel { get => GamePrefs.Get(StringHelper.OBSTACLE_INTRO_LEVEL, 0); set => GamePrefs.Set(StringHelper.OBSTACLE_INTRO_LEVEL, value); }
 
+    // --- BOOSTER ---
+    public static int GetBoosterCount(string id) => GamePrefs.Get(StringHelper.BOOSTER_COUNT + id, 0);
+    public static void SetBoosterCount(string id, int count) => GamePrefs.Set(StringHelper.BOOSTER_COUNT + id, count);
+    public static bool IsBoosterOpened(string id) => GamePrefs.Get(StringHelper.BOOSTER_OPENED + id, false);
+    public static void SetBoosterOpened(string id, bool opened) => GamePrefs.Set(StringHelper.BOOSTER_OPENED + id, opened);
+
     // --- SETTINGS ---
     public static bool OnMusic { get => GamePrefs.Get(StringHelper.ONOFF_MUSIC, true); set => GamePrefs.Set(StringHelper.ONOFF_MUSIC, value); }
     public static bool OnSound { get => GamePrefs.Get(StringHelper.ONOFF_SOUND, true); set => GamePrefs.Set(StringHelper.ONOFF_SOUND, value); }

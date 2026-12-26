@@ -41,3 +41,17 @@ MonoBehaviour:
     bottomBar: {fileID: 21300000, guid: 846c7ea2324eddc42976747050e82a6d, type: 3}
     boosterFrame: {fileID: 21300000, guid: 708c47dee58c0a04ba2819dfe4c726c2, type: 3}
     roundButton: {fileID: 21300000, guid: f07642c5a917edd4e98892cfce3e7406, type: 3}
+  - id: 5
+    background: {fileID: 21300000, guid: 9b371db99de814e4ba2d8c9ea6e69c7e, type: 3}
+    backgroundShade: {fileID: 21300000, guid: b0290f2bf36878b45b20e0e0b31a24c3, type: 3}
+    slot: {fileID: 21300000, guid: f9429eb82ffa3ac47bbe9ebddd39b34f, type: 3}
+    bottomBar: {fileID: 21300000, guid: ec2689f686ac96c4c96f30504dbf698e, type: 3}
+    boosterFrame: {fileID: 21300000, guid: 31c58fe2eb3ca74478f7124558fa5cec, type: 3}
+    roundButton: {fileID: 21300000, guid: 72697d115fa74ac4fa2a0546e85fb9a3, type: 3}
+  - id: 6
+    background: {fileID: 21300000, guid: dd5c11c98e68fee4a88ee38bcc7296d4, type: 3}
+    backgroundShade: {fileID: 21300000, guid: ec535d4a4d43e734fa652850fb2b8c01, type: 3}
+    slot: {fileID: 21300000, guid: 328dea95df3440a499a327cb37656384, type: 3}
+    bottomBar: {fileID: 21300000, guid: ed6c277d9535910438248c6838ab1297, type: 3}
+    boosterFrame: {fileID: 21300000, guid: 3eebb779b437e7a43b301080cd30f9b7, type: 3}
+    roundButton: {fileID: 21300000, guid: 64e648d066873e54f8b0f1bd221772ac, type: 3}

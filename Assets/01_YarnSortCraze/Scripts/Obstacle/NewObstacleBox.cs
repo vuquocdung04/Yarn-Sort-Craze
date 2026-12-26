@@ -38,8 +38,8 @@ public class NewObstacleBox : BaseBox, IPopupScale
     public void Setup(ObstacleEntry obstacle, Action closed)
     {
         picture.sprite = obstacle.picture;
-        txtName.text = obstacle.title;
-        txtDescription.text = obstacle.description;
+        LocalizedTMP.Bind(txtName).SetKey(obstacle.titleKey);
+        LocalizedTMP.Bind(txtDescription).SetKey(obstacle.descriptionKey);
         onClosed = closed;
     }
 

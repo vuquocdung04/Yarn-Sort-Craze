@@ -199,6 +199,15 @@ namespace ModuleTools.Localization
 			if (GUILayout.Button("Đọc lại", GUILayout.Height(ButtonHeight)))
 				_outputLoaded = false;
 			GUILayout.EndHorizontal();
+
+			using (new EditorGUI.DisabledScope(Application.isPlaying))
+			{
+				if (GUILayout.Button(new GUIContent("Sinh Keys từ JSON", $"Sửa JSON bằng tay, thêm key mới xong thì bấm nút này.\nSinh {KeysPath}"), GUILayout.Height(ButtonHeight)))
+				{
+					_outputLoaded = false;
+					EditorApplication.delayCall += () => LocalizationSheetImporter.GenerateKeys(JsonPath, KeysPath);
+				}
+			}
 		}
 
 		void DrawLive()

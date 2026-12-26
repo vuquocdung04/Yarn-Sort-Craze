@@ -49,7 +49,7 @@ namespace YarnSortCraze
         public int count;
         public bool huge;
         public bool hugeTail;
-        public bool locked;
+        public bool padlock;
         public bool mystery;
         public int ice;
         public int box;

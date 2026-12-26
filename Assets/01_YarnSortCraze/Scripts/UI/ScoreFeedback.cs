@@ -9,13 +9,14 @@ namespace YarnSortCraze
 
         [SerializeField] private RectTransform layer;
         [SerializeField] private RectTransform star;
+        [Tooltip("Chỗ điểm hiện ra trước khi bay lên ngôi sao. Kéo object này trong Scene để chỉnh.")]
+        [SerializeField] private RectTransform origin;
         [SerializeField] private ScoreGainLabel labelPrefab;
         [SerializeField] private ParticleFx starFx;
         [SerializeField] private float starFxPixelsPerUnit = 100f;
 
         private GamePlayConfigSO config;
         private GameTopBar topBar;
-        private Vector3 position;
         private int pending;
         private int pendingCells;
         private int score;
@@ -29,11 +30,10 @@ namespace YarnSortCraze
             config = gamePlayConfig;
         }
 
-        public void Add(int cells, int points, Vector3 worldPosition)
+        public void Add(int cells, int points)
         {
             pendingCells += cells;
             pending += points;
-            position = worldPosition;
         }
 
         private void Update()
@@ -61,7 +61,7 @@ namespace YarnSortCraze
             Rect rect = layer.rect;
             Vector2 spread = config.scoreSpread;
             Vector3 offset = new(Random.Range(-spread.x, spread.x) * rect.width, Random.Range(-spread.y, spread.y) * rect.height, 0f);
-            Vector3 start = layer.Project(position) + layer.TransformVector(offset);
+            Vector3 start = origin.position + layer.TransformVector(offset);
 
             ScoreGainLabel label = SimplePool2.Spawn(labelPrefab, start, layer.rotation);
             label.transform.SetParent(layer, false);

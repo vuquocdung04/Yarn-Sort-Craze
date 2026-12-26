@@ -136,166 +136,318 @@
   "KKWWPPPPPPPPPPPPPPPPPPPKKPPWWWWWWWWWWWWWWPPPPPPPKKWWPPPPPPPPPPKKYYYYYYYYYYYYYYYY",
   "KKWWPPPPPPPPPPPPPPPPPPPKKPPPPWWWWWWWWWWWWPPPPPPPKKWWPPPPPPPPPPKKYYYYYYYYYYYYYYYY"
  ],
- "stripeRows": 5,
+ "stripeRows": 1,
  "stripes": [
-  "CCCCCCCC",
-  "CCCCCCCC",
-  "CCCCCCCC",
-  "CCCCCCCC",
-  "CCCCCCCC",
-  "CCCCCCCC",
-  "CCCCCCCC",
-  "CCCCCCCC",
-  "CCCCCCCC",
-  "WWWWWWWW",
-  "WWWWWWWW",
-  "WWWWWWWW",
-  "WWWWWWWW",
-  "WWWWWWWW",
-  "WWWWWWWW",
-  "WWWWWWWW",
-  "WWWWWWWW",
-  "WWWWWWWW",
-  "PPPPPPPP",
-  "PPPPPPPP",
-  "PPPPPPPP",
-  "PPPPPPPP",
-  "PPPPPPPP",
-  "PPPPPPPP",
-  "PPPPPPPP",
-  "SSSSSSSS",
-  "SSSSSSSS",
-  "SSSSSSSS",
-  "SSSSSSSS",
-  "SSSSSSSS",
-  "SSSSSSSS",
-  "SSSSSSSS",
-  "CCCCCCCC",
-  "CCCCCCCC",
-  "CCCCCCCC",
-  "WWWWWWWW",
-  "WWWWWWWW",
-  "PPPPPPPP",
-  "PPPPPPPP",
-  "DDDDDDDD",
-  "DDDDDDDD",
-  "DDDDDDDD",
-  "DDDDDDDD",
-  "DDDDDDDD",
-  "DDDDDDDD",
-  "DDDDDDDD",
-  "DDDDDDDD",
-  "DDDDDDDD",
-  "VVVVVVVV",
-  "VVVVVVVV",
-  "VVVVVVVV",
-  "VVVVVVVV",
-  "VVVVVVVV",
-  "VVVVVVVV",
+  "RROOOOOOOOOOOOOOOOCCCCCCCCCCCCCCCWWCCCCCCCCCCCCCCKKKKPPPPPPPPPPPPPPPPPYYYYYYYYYY",
+  "RROOOOOOOOOOOOOOOOCCCCCCCCCCCCCCCWWCCCCCCCCCCCCCCKKKKPPPPPPPPPPPPPPPPPYYYYYYYYYY",
+  "RROOOOOOOOOOOOOOOOCCCCCCCCCCCCCCCWWCCCCCCCCCCCCCCKKKKPPPPPPPPPPPPPPPPPYYYYYYYYYY",
+  "RROOOOOOOOOOOOOOOOCCCCCCCCCCCCCCWWCCCCCCCCCCCCCCCKKKKPPPPPPPPPPPPPPPPPYYYYYYYYYY",
+  "RROOOOOOOOOOOOOOOOCCCCCCCCCCCCCCWWCCCCCCCCCCCCCCCKKKKPPPPPPPPPPPPPPPPPYYYYYYYYYY",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "C",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "D",
+  "V",
+  "V",
+  "V",
+  "V",
+  "V",
+  "V",
+  "V",
+  "V",
+  "V",
+  "V",
+  "V",
+  "V",
+  "V",
+  "V",
+  "V",
+  "V",
+  "V",
+  "V",
+  "V",
+  "V",
+  "V",
+  "V",
+  "V",
+  "V",
+  "V",
+  "V",
+  "V",
+  "V",
+  "V",
+  "V",
+  "VVGGGGGG",
+  "VVGGGGGG",
+  "VVGGGGGG",
+  "VVGGGGGG",
   "VVGGGGGG"
  ],
  "columns": [
   {
    "spools": [
     {
+     "color": "white",
+     "count": 600
+    },
+    {
      "color": "cyan",
-     "count": 800
+     "count": 700,
+     "box": 6
     },
     {
-     "color": "black",
-     "count": 380
+     "color": "cyan",
+     "count": 1000,
+     "huge": true
     },
     {
-     "color": "light_purple",
-     "count": 800
+     "color": "cyan",
+     "count": 400,
+     "box": 12
     },
     {
      "color": "white",
      "count": 800
-    },
-    {
-     "color": "cyan",
-     "count": 800
-    },
-    {
-     "color": "purple",
-     "count": 800
-    },
-    {
-     "color": "white",
-     "count": 400
-    },
-    {
-     "color": "cyan",
-     "count": 400
     },
     {
      "color": "rose",
-     "count": 400
-    },
-    {
-     "color": "dark_green",
-     "count": 800
-    },
-    {
-     "color": "white",
-     "count": 190
-    }
-   ]
-  },
-  {
-   "spools": [
-    {
-     "color": "white",
-     "count": 800
-    },
-    {
-     "color": "cyan",
-     "count": 800
-    },
-    {
-     "color": "cyan",
-     "count": 800
-    },
-    {
-     "color": "white",
-     "count": 800
-    },
-    {
-     "color": "light_purple",
-     "count": 400
-    },
-    {
-     "color": "orange",
-     "count": 220
-    },
-    {
-     "color": "yellow",
-     "count": 50
-    },
-    {
-     "color": "dark_green",
-     "count": 400
-    },
-    {
-     "color": "rose",
-     "count": 400
-    },
-    {
-     "color": "dark_green",
-     "count": 400
-    },
-    {
-     "color": "rose",
-     "count": 400
-    }
-   ]
-  },
-  {
-   "spools": [
-    {
-     "color": "rose",
-     "count": 800
+     "count": 500
     },
     {
      "color": "rose",
@@ -303,7 +455,7 @@
     },
     {
      "color": "light_purple",
-     "count": 800
+     "count": 600
     },
     {
      "color": "cyan",
@@ -311,127 +463,210 @@
     },
     {
      "color": "rose",
-     "count": 800
+     "count": 700
     },
     {
-     "color": "white",
+     "color": "light_purple",
      "count": 400
-    },
-    {
-     "color": "rose",
-     "count": 400
-    },
-    {
-     "color": "cyan",
-     "count": 800
-    },
-    {
-     "color": "dark_green",
-     "count": 400
-    },
-    {
-     "color": "white",
-     "count": 400
-    },
-    {
-     "color": "rose",
-     "count": 315
-    }
-   ]
-  },
-  {
-   "spools": [
-    {
-     "color": "black",
-     "count": 400
-    },
-    {
-     "color": "yellow",
-     "count": 400
-    },
-    {
-     "color": "cyan",
-     "count": 800
     },
     {
      "color": "purple",
      "count": 400
+    }
+   ]
+  },
+  {
+   "spools": [
+    {
+     "color": "white",
+     "count": 700
     },
     {
-     "color": "light_purple",
-     "count": 400
+     "color": "black",
+     "count": 600
     },
     {
-     "color": "dark_green",
+     "hugeTail": true
+    },
+    {
+     "color": "cyan",
      "count": 800
     },
     {
      "color": "light_purple",
+     "count": 700,
+     "box": 15
+    },
+    {
+     "color": "white",
+     "count": 600
+    },
+    {
+     "color": "white",
+     "count": 200
+    },
+    {
+     "color": "light_purple",
+     "count": 300
+    },
+    {
+     "color": "dark_green",
      "count": 400
+    },
+    {
+     "color": "purple",
+     "count": 600
     },
     {
      "color": "green",
      "count": 300
     },
     {
-     "color": "white",
-     "count": 400
-    },
-    {
-     "color": "cyan",
-     "count": 255
-    },
-    {
      "color": "purple",
-     "count": 250
+     "count": 300
     }
    ]
   },
   {
    "spools": [
     {
-     "color": "orange",
-     "count": 400
-    },
-    {
-     "color": "white",
-     "count": 800
-    },
-    {
-     "color": "white",
-     "count": 800
-    },
-    {
      "color": "red",
-     "count": 190
+     "count": 200
+    },
+    {
+     "color": "orange",
+     "count": 700
+    },
+    {
+     "color": "cyan",
+     "count": 600
+    },
+    {
+     "color": "rose",
+     "count": 300
+    },
+    {
+     "color": "white",
+     "count": 600,
+     "box": 12
+    },
+    {
+     "color": "white",
+     "count": 1000,
+     "huge": true
     },
     {
      "color": "dark_green",
-     "count": 400
+     "count": 700
     },
     {
-     "color": "purple",
-     "count": 400
+     "color": "white",
+     "count": 600
+    },
+    {
+     "color": "dark_green",
+     "count": 500
+    },
+    {
+     "color": "dark_green",
+     "count": 800
+    },
+    {
+     "color": "dark_green",
+     "count": 500
+    }
+   ]
+  },
+  {
+   "spools": [
+    {
+     "color": "rose",
+     "count": 1000,
+     "huge": true
+    },
+    {
+     "color": "yellow",
+     "count": 300
+    },
+    {
+     "color": "yellow",
+     "count": 200,
+     "box": 6
+    },
+    {
+     "color": "rose",
+     "count": 500
+    },
+    {
+     "hugeTail": true
+    },
+    {
+     "color": "rose",
+     "count": 700
+    },
+    {
+     "color": "light_purple",
+     "count": 800
+    },
+    {
+     "color": "dark_green",
+     "count": 500
+    },
+    {
+     "color": "white",
+     "count": 300
+    },
+    {
+     "color": "rose",
+     "count": 300
+    },
+    {
+     "color": "cyan",
+     "count": 200
+    }
+   ]
+  },
+  {
+   "spools": [
+    {
+     "hugeTail": true
     },
     {
      "color": "cyan",
      "count": 400
     },
     {
-     "color": "purple",
-     "count": 400
+     "color": "cyan",
+     "count": 600,
+     "box": 8
     },
     {
-     "color": "rose",
-     "count": 400
+     "color": "black",
+     "count": 200
+    },
+    {
+     "color": "cyan",
+     "count": 600
     },
     {
      "color": "dark_green",
+     "count": 200
+    },
+    {
+     "color": "cyan",
+     "count": 700
+    },
+    {
+     "color": "purple",
+     "count": 600
+    },
+    {
+     "color": "white",
      "count": 400
     },
     {
      "color": "purple",
-     "count": 250
+     "count": 600
     }
    ]
   }

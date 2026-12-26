@@ -20,14 +20,14 @@ namespace YarnSortCraze.EditorTools
 
         private const string GAME_SCENE_PATH = "Assets/00_Game/Scenes/GamePlayScene.unity";
         private const string LEVEL_DIR = "Assets/01_YarnSortCraze/Resources/Levels";
-        private const string TAB = "Tab";
-        private const string TAB_LEVEL = "Level";
-        private const string TAB_PLAY = "Thông số chơi";
-        private const string TAB_COLOR = "Màu len";
-        private const string TAB_THEME = "Màu nền";
-        private const string TAB_BOOSTER = "Booster";
-        private const string TAB_TUTORIAL = "Hướng dẫn";
-        private const string TAB_OBSTACLE = "Chướng ngại";
+        private const string SECTION_TEST = "Chơi thử";
+        private const string SECTION_LEVEL = "Danh sách level";
+        private const string SECTION_PLAY = "Thông số chơi";
+        private const string SECTION_COLOR = "Màu len";
+        private const string SECTION_THEME = "Màu nền";
+        private const string SECTION_BOOSTER = "Booster";
+        private const string SECTION_TUTORIAL = "Hướng dẫn";
+        private const string SECTION_OBSTACLE = "Chướng ngại";
         private const float BUTTON_HEIGHT = 28f;
         private const float THUMB = 92f;
 
@@ -35,27 +35,27 @@ namespace YarnSortCraze.EditorTools
         private SerializedObject game;
         private GUIStyle infoStyle;
 
-        [TabGroup(TAB, TAB_PLAY), PropertyOrder(1)]
+        [FoldoutGroup(SECTION_PLAY), PropertyOrder(2)]
         [ShowInInspector, HideLabel, InlineEditor(InlineEditorObjectFieldModes.CompletelyHidden)]
         private GamePlayConfigSO playConfig;
 
-        [TabGroup(TAB, TAB_COLOR), PropertyOrder(2)]
+        [FoldoutGroup(SECTION_COLOR), PropertyOrder(3)]
         [ShowInInspector, HideLabel, InlineEditor(InlineEditorObjectFieldModes.CompletelyHidden)]
         private YarnColorCatalogSO colors;
 
-        [TabGroup(TAB, TAB_THEME), PropertyOrder(3)]
+        [FoldoutGroup(SECTION_THEME), PropertyOrder(4)]
         [ShowInInspector, HideLabel, InlineEditor(InlineEditorObjectFieldModes.CompletelyHidden)]
         private ThemeCatalogSO themes;
 
-        [TabGroup(TAB, TAB_BOOSTER), PropertyOrder(4)]
+        [FoldoutGroup(SECTION_BOOSTER), PropertyOrder(5)]
         [ShowInInspector, HideLabel, InlineEditor(InlineEditorObjectFieldModes.CompletelyHidden)]
         private BoosterCatalogSO boosters;
 
-        [TabGroup(TAB, TAB_TUTORIAL), PropertyOrder(5)]
+        [FoldoutGroup(SECTION_TUTORIAL), PropertyOrder(6)]
         [ShowInInspector, HideLabel, InlineEditor(InlineEditorObjectFieldModes.CompletelyHidden)]
         private TutorialCatalogSO tutorials;
 
-        [TabGroup(TAB, TAB_OBSTACLE), PropertyOrder(6)]
+        [FoldoutGroup(SECTION_OBSTACLE), PropertyOrder(7)]
         [ShowInInspector, HideLabel, InlineEditor(InlineEditorObjectFieldModes.CompletelyHidden)]
         private ObstacleCatalogSO obstacles;
 
@@ -90,11 +90,10 @@ namespace YarnSortCraze.EditorTools
             if (Application.isPlaying) Repaint();
         }
 
-        [TabGroup(TAB, TAB_LEVEL), PropertyOrder(0), OnInspectorGUI]
-        private void DrawLevelTab()
+        [FoldoutGroup(SECTION_TEST, true), PropertyOrder(0), OnInspectorGUI]
+        private void DrawTest()
         {
-            if (game == null || game.targetObject == null) game = new SerializedObject(GameConfigSO.Instance);
-            game.Update();
+            LoadGameConfig();
 
             SerializedProperty testing = game.FindProperty("testing");
             SerializedProperty levelTest = game.FindProperty("levelTest");
@@ -105,12 +104,13 @@ namespace YarnSortCraze.EditorTools
             SaveGameConfig();
             DrawProgress();
             DrawStreak();
+            DrawCoin();
+            DrawBoosters();
             EditorGUILayout.PropertyField(game.FindProperty("targetFrameRate"), new GUIContent("Target FPS"));
             SaveGameConfig();
 
             DrawStatus();
             DrawActions();
-            DrawLevels();
         }
 
         private static void DrawLevelTest(SerializedProperty testing, SerializedProperty levelTest)
@@ -129,7 +129,7 @@ namespace YarnSortCraze.EditorTools
             if (levelTest.intValue != before) testing.boolValue = true;
         }
 
-        private static void DrawProgress()
+        private void DrawProgress()
         {
             using (new EditorGUILayout.HorizontalScope())
             {
@@ -140,7 +140,38 @@ namespace YarnSortCraze.EditorTools
 
                 UseProfile.Level = edited;
                 UseProfile.ObstacleIntroLevel = edited - 1;
+                foreach (BoosterEntry booster in boosters.Boosters) UseProfile.SetBoosterOpened(booster.id, booster.unlockLevel < edited);
             }
+        }
+
+        private static void DrawCoin()
+        {
+            int saved = UseProfile.Coin;
+            int edited = Mathf.Max(0, EditorGUILayout.DelayedIntField(new GUIContent("Số xu", "Xu đang có trên máy này."), saved));
+            if (edited == saved) return;
+
+            UseProfile.Coin = edited;
+            PostChange(EventID.CHANGE_COIN);
+        }
+
+        private void DrawBoosters()
+        {
+            if (boosters == null) return;
+
+            foreach (BoosterEntry booster in boosters.Boosters)
+            {
+                int saved = UseProfile.GetBoosterCount(booster.id);
+                int edited = Mathf.Max(0, EditorGUILayout.DelayedIntField(new GUIContent($"Số {LocalizationManager.Get(booster.titleKey)}", "Đặt 0 rồi bấm booster trong game thì hiện popup mua."), saved));
+                if (edited == saved) continue;
+
+                UseProfile.SetBoosterCount(booster.id, edited);
+                PostChange(EventID.CHANGE_BOOSTER);
+            }
+        }
+
+        private static void PostChange(EventID id)
+        {
+            if (Application.isPlaying) EventDispatcher.EventDispatcher.Instance.PostEvent(id);
         }
 
         private void DrawStreak()
@@ -175,21 +206,26 @@ namespace YarnSortCraze.EditorTools
                         PlayCurrent();
 
                 using (new EditorGUI.DisabledScope(controller == null))
+                {
                     if (GUILayout.Button(new GUIContent("Thắng ngay", "Chỉ dùng được lúc Play."), GUILayout.Height(BUTTON_HEIGHT)))
                         controller.Win();
+
+                    if (GUILayout.Button(new GUIContent("Thua ngay", "Chỉ dùng được lúc Play. Có ống trong khay thì hiện popup hồi sinh, không có thì hiện popup thua."), GUILayout.Height(BUTTON_HEIGHT)))
+                        controller.Lose();
+                }
             }
         }
 
+        [FoldoutGroup(SECTION_LEVEL, true), PropertyOrder(1), OnInspectorGUI]
         private void DrawLevels()
         {
-            EditorGUILayout.Space(8f);
             using (new EditorGUILayout.HorizontalScope())
             {
-                EditorGUILayout.LabelField($"Các level đang có ({levels.Count}), bấm để chơi", EditorStyles.boldLabel);
+                EditorGUILayout.LabelField($"Có {levels.Count} level, bấm vào hình để chơi");
                 if (GUILayout.Button("Đọc lại", GUILayout.Width(70f))) LoadLevels();
             }
 
-            int columns = Mathf.Max(1, Mathf.FloorToInt((position.width - 40f) / (THUMB + 14f)));
+            int columns = Mathf.Max(1, Mathf.FloorToInt((position.width - 56f) / (THUMB + 14f)));
             int picked = 0;
 
             for (int i = 0; i < levels.Count; i += columns)
@@ -222,7 +258,7 @@ namespace YarnSortCraze.EditorTools
 
         private void PlayLevel(int number)
         {
-            game.Update();
+            LoadGameConfig();
             game.FindProperty("testing").boolValue = true;
             game.FindProperty("levelTest").intValue = number;
             SaveGameConfig();
@@ -244,6 +280,12 @@ namespace YarnSortCraze.EditorTools
             }
 
             EditorApplication.isPlaying = true;
+        }
+
+        private void LoadGameConfig()
+        {
+            if (game == null || game.targetObject == null) game = new SerializedObject(GameConfigSO.Instance);
+            game.Update();
         }
 
         private void SaveGameConfig()
@@ -283,9 +325,14 @@ namespace YarnSortCraze.EditorTools
                 foreach (SpoolData spool in column.spools)
                 {
                     if (spool.hugeTail) continue;
+                    if (spool.padlock)
+                    {
+                        locked++;
+                        continue;
+                    }
+
                     spools++;
                     if (spool.huge) huge++;
-                    if (spool.locked) locked++;
                     if (spool.mystery) mystery++;
                     if (spool.ice > 0) frozen++;
                     if (spool.box > 0) boxed++;

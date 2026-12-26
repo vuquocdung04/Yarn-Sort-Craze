@@ -19,6 +19,7 @@ namespace YarnSortCraze
         {
             int count = Mathf.Clamp(amount, 1, maxCoins);
             int arrived = 0;
+            AudioManager.Sfx(AudioKeys.COIN_SPAWN);
 
             for (int i = 0; i < count; i++)
             {
@@ -32,6 +33,7 @@ namespace YarnSortCraze
 
                 coin.Fly(scatter, bend, target.position, i * stagger, duration, () =>
                 {
+                    AudioManager.Sfx(AudioKeys.COIN_LAND);
                     SimplePool2.Despawn(coin.gameObject);
                     target.DOKill(true);
                     target.DOPunchScale(Vector3.one * targetPunch, 0.2f, 4, 0.5f).SetLink(target.gameObject);

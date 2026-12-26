@@ -11,7 +11,9 @@ namespace YarnSortCraze
 
         private readonly Dictionary<Spool, TutorialHand> hands = new();
 
-        public void Init(TutorialEntry entry, SpoolQueue queue)
+        public bool IsDone => hands.Count == 0;
+
+        public void Init(TutorialEntry entry, SpoolQueue queue, float tipHeight)
         {
             foreach (int column in entry.columns)
             {
@@ -23,13 +25,15 @@ namespace YarnSortCraze
                 hands.Add(spool, hand);
             }
 
-            tip.Init(entry.tip);
+            tip.Init(entry.tipKey, tipHeight);
         }
+
+        public bool IsTarget(Spool spool) => hands.ContainsKey(spool);
 
         public void OnTaken(Spool spool)
         {
             if (hands.Remove(spool, out TutorialHand hand)) hand.Leave();
-            if (hands.Count == 0) tip.Leave();
+            if (IsDone) tip.Leave();
         }
     }
 }

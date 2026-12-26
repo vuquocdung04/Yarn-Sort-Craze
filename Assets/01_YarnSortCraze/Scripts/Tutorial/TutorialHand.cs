@@ -19,9 +19,10 @@ namespace YarnSortCraze
         [SerializeField] private float ringStartScale = 0.25f;
         [SerializeField] private float ringDuration = 0.5f;
 
-        public void Init(Vector3 position)
+        public void Init(Vector3 position, float angle = 0f)
         {
             transform.position = position;
+            transform.localRotation = Quaternion.Euler(0f, 0f, angle);
             transform.localScale = Vector3.zero;
             transform.DOScale(1f, showDuration).SetEase(Ease.OutBack).SetLink(gameObject);
 

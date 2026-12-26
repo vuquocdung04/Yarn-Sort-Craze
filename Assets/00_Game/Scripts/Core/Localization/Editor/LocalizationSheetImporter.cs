@@ -91,6 +91,7 @@ namespace ModuleTools.Localization
 			string keysSource = BuildKeysSource(keys, errors);
 
 			if (errors.Count > 0) return Fail(errors);
+			if (!ConfirmOverwrite(ReadOutput(jsonPath), keys)) return false;
 
 			WriteAsset(jsonPath, JsonConvert.SerializeObject(data, Formatting.Indented));
 			WriteAsset(keysPath, keysSource);
@@ -104,6 +105,38 @@ namespace ModuleTools.Localization
 			EditorUtility.DisplayDialog(Title, $"Đã tải {tables.Count} tab.\n{summary}" + (warnings.Count > 0 ? $"\n\n{warnings.Count} cảnh báo — xem Console." : ""), "OK");
 
 			return true;
+		}
+
+		public static bool GenerateKeys(string jsonPath, string keysPath)
+		{
+			LocalizationData data = ReadOutput(jsonPath);
+			if (data == null) return false;
+
+			var errors = new List<string>();
+			List<string> keys = KeysOf(data);
+			string source = BuildKeysSource(keys, errors);
+
+			if (errors.Count > 0) return Fail(errors);
+
+			WriteAsset(keysPath, source);
+			Debug.Log($"<color=cyan>[Localization]</color> Đã sinh {keysPath}: {keys.Count} key.");
+			return true;
+		}
+
+		static List<string> KeysOf(LocalizationData data) => data.texts.Values.SelectMany(table => table.Keys).Distinct().ToList();
+
+		static bool ConfirmOverwrite(LocalizationData local, List<string> sheetKeys)
+		{
+			if (local == null) return true;
+
+			List<string> lost = KeysOf(local).Except(sheetKeys).ToList();
+			if (lost.Count == 0) return true;
+
+			return EditorUtility.DisplayDialog(
+				Title,
+				$"Sheet không có {lost.Count} key đang nằm trong JSON local. Ghi đè là mất các key này:\n- {string.Join("\n- ", lost.Take(10))}" + (lost.Count > 10 ? "\n..." : ""),
+				"Ghi đè",
+				"Huỷ");
 		}
 
 		public static LocalizationData Build(

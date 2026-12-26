@@ -55,6 +55,7 @@ namespace YarnSortCraze
             shards.enabled = true;
             SetAge(0f);
 
+            AudioManager.Sfx(AudioKeys.ICE_BREAK);
             SimplePool2.Spawn(Config.iceBreakFx, transform.position, transform.rotation).PlayPooled();
             NotifyOpened();
         }

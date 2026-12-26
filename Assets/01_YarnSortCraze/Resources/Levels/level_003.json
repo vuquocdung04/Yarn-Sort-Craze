@@ -124,34 +124,143 @@
   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
   "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP"
  ],
- "stripeRows": 5,
+ "stripeRows": 1,
  "stripes": [
-  "PPPPPPPP",
-  "PPPPPPPP",
-  "PPPPPPPP",
-  "PPPPPPPP",
-  "PPPPPPPP",
-  "PPPPPPPP",
-  "RRRRRRRR",
-  "RRRRRRRR",
-  "RRRRRRRR",
-  "RRRRRRRR",
-  "UUUUUUUU",
-  "UUUUUUUU",
-  "UUUUUUUU",
-  "UUUUUUUU",
-  "UUUUUUUU",
-  "BBBBBBBB",
-  "BBBBBBBB",
-  "BBBBBBBB",
-  "BBBBBBBB",
-  "BBBBBBBB",
-  "BBBBBBBB",
-  "YYYYYYYY",
-  "YYYYYYYY",
-  "YYYYYYYY",
-  "YYYYYYYY",
-  "YYYYYYYY"
+  "GGGGGGGGGGGGGGGDDDDDDDDDDDDDDRRRRRRRRRRRRRRBBBBBBPPPPPPPPPPPWWWWWWWWWWWWWWWWWWWW",
+  "GGGGGGGGGGGGGGGDDDDDDDDDDDDDDRRRRRRRRRRRRRRBBBBBBPPPPPPPPPPPWWWWWWWWWWWWWWWWWWWW",
+  "GGGGGGGGGGGGGGGDDDDDDDDDDDDDDRRRRRRRRRRRRRRBBBBBBPPPPPPPPPPPWWWWWWWWWWWWWWWWWWWW",
+  "GGGGGGGGGGGGGGGDDDDDDDDDDDDDDRRRRRRRRRRRRRRBBBBBBPPPPPPPPPPPWWWWWWWWWWWWWWWWWWWW",
+  "GGGGGGGGGGGGGGGDDDDDDDDDDDDDDRRRRRRRRRRRRRRBBBBBBPPPPPPPPPPPWWWWWWWWWWWWWWWWWWWW",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "P",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "R",
+  "U",
+  "U",
+  "U",
+  "U",
+  "U",
+  "U",
+  "U",
+  "U",
+  "U",
+  "U",
+  "U",
+  "U",
+  "U",
+  "U",
+  "U",
+  "U",
+  "U",
+  "U",
+  "U",
+  "U",
+  "U",
+  "U",
+  "U",
+  "U",
+  "U",
+  "B",
+  "B",
+  "B",
+  "B",
+  "B",
+  "B",
+  "B",
+  "B",
+  "B",
+  "B",
+  "B",
+  "B",
+  "B",
+  "B",
+  "B",
+  "B",
+  "B",
+  "B",
+  "B",
+  "B",
+  "B",
+  "B",
+  "B",
+  "B",
+  "B",
+  "B",
+  "B",
+  "B",
+  "B",
+  "B",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y"
  ],
  "columns": [
   {
@@ -165,6 +274,14 @@
      "count": 800
     },
     {
+     "color": "rose",
+     "count": 800
+    },
+    {
+     "color": "rose",
+     "count": 800
+    },
+    {
      "color": "red",
      "count": 400
     },
@@ -173,16 +290,8 @@
      "count": 800
     },
     {
-     "color": "rose",
-     "count": 800
-    },
-    {
-     "color": "rose",
-     "count": 800
-    },
-    {
      "color": "burgundy",
-     "count": 170
+     "count": 200
     },
     {
      "color": "yellow",
@@ -197,7 +306,7 @@
      "count": 800
     },
     {
-     "color": "burgundy",
+     "color": "rose",
      "count": 800
     },
     {
@@ -209,12 +318,12 @@
      "count": 800
     },
     {
-     "color": "rose",
+     "color": "burgundy",
      "count": 800
     },
     {
      "color": "rose",
-     "count": 245
+     "count": 300
     },
     {
      "color": "yellow",
@@ -235,15 +344,15 @@
     },
     {
      "color": "dark_green",
-     "count": 400
+     "count": 300
     },
     {
      "color": "green",
-     "count": 325
+     "count": 400
     },
     {
      "color": "red",
-     "count": 330
+     "count": 400
     },
     {
      "color": "red",
@@ -266,7 +375,7 @@
     },
     {
      "color": "white",
-     "count": 100
+     "count": 200
     },
     {
      "color": "red",
@@ -282,7 +391,7 @@
     },
     {
      "color": "dark_green",
-     "count": 30
+     "count": 200
     },
     {
      "color": "yellow",

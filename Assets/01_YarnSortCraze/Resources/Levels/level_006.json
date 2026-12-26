@@ -124,201 +124,304 @@
   "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL",
   "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
  ],
- "stripeRows": 5,
+ "stripeRows": 1,
  "stripes": [
-  "LLLLLLLL",
-  "LLLLLLLL",
-  "LLLLLLLL",
-  "LLLLLLLL",
-  "YYYYYYYY",
-  "YYYYYYYY",
-  "YYYYYYYY",
-  "YYYYYYYY",
-  "YYYYYYYY",
-  "SSSSSSSS",
-  "SSSSSSSS",
-  "SSSSSSSS",
-  "SSSSSSSS",
-  "SSSSSSSS",
-  "OOOOOOOO",
-  "OOOOOOOO",
-  "OOOOOOOO",
-  "OOOOOOOO",
-  "OOOOOOOO",
-  "OOOOOOOO",
-  "OOOOOOOO",
-  "MMMMMMMM",
-  "MMMMMMMM",
-  "MMMMMMMM",
-  "MMMMMMMM",
-  "MMMMMMMM"
+  "WWWWWWWWWWWWWWWWWKKKKYYYYYYLLLLLLLLLLLLLLLLLLLLLWWWWWWWWWWWWWWWWWOOOONNNNNNNNNNN",
+  "WWWWWWWWWWWWWWWWWKKKKYYYYYYLLLLLLLLLLLLLLLLLLLLLWWWWWWWWWWWWWWWWWOOOONNNNNNNNNNN",
+  "WWWWWWWWWWWWWWWWWKKKKYYYYYYLLLLLLLLLLLLLLLLLLLLLWWWWWWWWWWWWWWWWWOOOONNNNNNNNNNN",
+  "WWWWWWWWWWWWWWWWWKKKKYYYYYYLLLLLLLLLLLLLLLLLLLLLWWWWWWWWWWWWWWWWWOOOONNNNNNNNNNN",
+  "WWWWWWWWWWWWWWWWWKKKKYYYYYYLLLLLLLLLLLLLLLLLLLLLWWWWWWWWWWWWWWWWWOOOONNNNNNNNNNN",
+  "L",
+  "L",
+  "L",
+  "L",
+  "L",
+  "L",
+  "L",
+  "L",
+  "L",
+  "L",
+  "L",
+  "L",
+  "L",
+  "L",
+  "L",
+  "L",
+  "L",
+  "L",
+  "L",
+  "L",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "Y",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "S",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "O",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M",
+  "M"
  ],
  "columns": [
   {
    "spools": [
     {
-     "color": "emerald_green",
-     "count": 800
+     "color": "orange",
+     "count": 500
     },
     {
-     "color": "black",
-     "count": 400,
-     "locked": true
-    },
-    {
-     "color": "emerald_green",
-     "count": 800
-    },
-    {
-     "color": "light_purple",
-     "count": 800
-    },
-    {
-     "color": "light_purple",
-     "count": 400
+     "padlock": true
     },
     {
      "color": "yellow",
-     "count": 400
-    },
-    {
-     "color": "emerald_green",
-     "count": 200
-    },
-    {
-     "color": "orange",
-     "count": 380
-    }
-   ]
-  },
-  {
-   "spools": [
-    {
-     "color": "emerald_green",
-     "count": 800
-    },
-    {
-     "color": "yellow",
-     "count": 800,
-     "locked": true
-    },
-    {
-     "color": "light_purple",
-     "count": 800
-    },
-    {
-     "color": "emerald_green",
-     "count": 800
-    },
-    {
-     "color": "orange",
-     "count": 400
-    },
-    {
-     "color": "emerald_green",
-     "count": 200
-    },
-    {
-     "color": "yellow",
-     "count": 400
-    },
-    {
-     "color": "pink",
-     "count": 400
-    }
-   ]
-  },
-  {
-   "spools": [
-    {
-     "color": "emerald_green",
-     "count": 800
-    },
-    {
-     "color": "orange",
-     "count": 800,
-     "locked": true
-    },
-    {
-     "color": "pink",
-     "count": 800
+     "count": 600
     },
     {
      "color": "white",
-     "count": 30
+     "count": 200
+    },
+    {
+     "color": "emerald_green",
+     "count": 800
+    },
+    {
+     "color": "brown",
+     "count": 300
     },
     {
      "color": "orange",
      "count": 800
     },
     {
-     "color": "emerald_green",
-     "count": 95
+     "color": "pink",
+     "count": 400
     },
     {
      "color": "orange",
-     "count": 400
-    },
-    {
-     "color": "yellow",
-     "count": 400
+     "count": 200
     }
    ]
   },
   {
    "spools": [
     {
-     "color": "brown",
-     "count": 245
+     "color": "emerald_green",
+     "count": 800
+    },
+    {
+     "color": "emerald_green",
+     "count": 1600,
+     "huge": true
+    },
+    {
+     "color": "emerald_green",
+     "count": 200
     },
     {
      "color": "yellow",
-     "count": 800,
-     "locked": true
+     "count": 600
+    },
+    {
+     "color": "light_purple",
+     "count": 600
+    },
+    {
+     "color": "emerald_green",
+     "count": 300
+    },
+    {
+     "color": "orange",
+     "count": 600
+    },
+    {
+     "color": "pink",
+     "count": 200
+    }
+   ]
+  },
+  {
+   "spools": [
+    {
+     "color": "yellow",
+     "count": 800
+    },
+    {
+     "hugeTail": true
+    },
+    {
+     "color": "emerald_green",
+     "count": 500
+    },
+    {
+     "color": "light_purple",
+     "count": 300
+    },
+    {
+     "color": "yellow",
+     "count": 500
+    },
+    {
+     "color": "orange",
+     "count": 400
+    },
+    {
+     "color": "pink",
+     "count": 700
+    },
+    {
+     "color": "orange",
+     "count": 300
+    }
+   ]
+  },
+  {
+   "spools": [
+    {
+     "color": "emerald_green",
+     "count": 700
     },
     {
      "color": "black",
-     "count": 180
+     "count": 600
+    },
+    {
+     "padlock": true
+    },
+    {
+     "color": "emerald_green",
+     "count": 500
     },
     {
      "color": "orange",
      "count": 800
     },
     {
-     "color": "emerald_green",
-     "count": 400
-    },
-    {
-     "color": "emerald_green",
-     "count": 400
-    },
-    {
-     "color": "pink",
+     "color": "light_purple",
      "count": 800
     },
     {
      "color": "yellow",
-     "count": 270
+     "count": 600
+    },
+    {
+     "color": "pink",
+     "count": 700
+    },
+    {
+     "color": "light_purple",
+     "count": 300
     }
    ]
   }
  ],
  "keys": [
   {
-   "column": 4,
-   "row": 6
+   "column": 20,
+   "row": 20
   },
   {
-   "column": 76,
-   "row": 6
-  },
-  {
-   "column": 24,
-   "row": 4
-  },
-  {
-   "column": 13,
-   "row": 34
+   "column": 68,
+   "row": 28
   }
  ]
 }

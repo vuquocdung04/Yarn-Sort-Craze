@@ -28,9 +28,10 @@ namespace YarnSortCraze
 
         private bool leaving;
 
-        public void Init(string tip)
+        public void Init(string tipKey, float height)
         {
-            txtTip.text = tip;
+            ((RectTransform)transform).anchoredPosition += Vector2.up * height;
+            LocalizedTMP.Bind(txtTip).SetKey(tipKey);
             txtTip.maxVisibleCharacters = 0;
 
             cat.AnimationState.SetAnimation(BODY_TRACK, appearAnimation, false);
@@ -61,10 +62,16 @@ namespace YarnSortCraze
             cat.AnimationState.SetAnimation(MOUTH_TRACK, talkAnimation, true);
 
             DOTween.To(() => txtTip.maxVisibleCharacters, ShowCharacters, count, count / charactersPerSecond)
-                .SetEase(Ease.Linear).SetTarget(txtTip).SetLink(gameObject).OnComplete(StopTalking);
+                .SetEase(Ease.Linear).SetTarget(txtTip).SetLink(gameObject).OnComplete(FinishTalking);
         }
 
         private void ShowCharacters(int count) => txtTip.maxVisibleCharacters = count;
+
+        private void FinishTalking()
+        {
+            txtTip.maxVisibleCharacters = int.MaxValue;
+            StopTalking();
+        }
 
         private void StopTalking() => cat.AnimationState.SetEmptyAnimation(MOUTH_TRACK, 0.1f);
 

@@ -14,8 +14,32 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BoosterCatalogSO
   boosters:
   - id: remove
-    unlockLevel: 2
-  - id: shuffle
     unlockLevel: 3
+    unlockAmount: 3
+    titleKey: Booster.Remove
+    descriptionKey: Booster.RemoveDes
+    icon: {fileID: 21300000, guid: 78956d08f67c25e4e8e715892da875c1, type: 3}
+    disabledIcon: {fileID: 21300000, guid: 17609f9bc3e761f42a2133d0906d870b, type: 3}
+    price: 700
+    buyAmount: 1
+    adAmount: 1
+  - id: shuffle
+    unlockLevel: 4
+    unlockAmount: 3
+    titleKey: Booster.Shuffle
+    descriptionKey: Booster.ShuffleDes
+    icon: {fileID: 21300000, guid: f9a975247094ba241be831dd3e7d911c, type: 3}
+    disabledIcon: {fileID: 21300000, guid: fc761df65b924c74c8f3153e337e8057, type: 3}
+    price: 700
+    buyAmount: 1
+    adAmount: 1
   - id: magnet
-    unlockLevel: 5
+    unlockLevel: 6
+    unlockAmount: 3
+    titleKey: Booster.Magnet
+    descriptionKey: Booster.MagnetDes
+    icon: {fileID: 21300000, guid: 8f56b4784e83497449a0f82e11c5e62d, type: 3}
+    disabledIcon: {fileID: 21300000, guid: a702ea792d6c83f4e806289057f98143, type: 3}
+    price: 900
+    buyAmount: 1
+    adAmount: 1

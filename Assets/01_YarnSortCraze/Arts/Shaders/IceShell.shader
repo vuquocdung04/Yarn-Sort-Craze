@@ -19,6 +19,7 @@ Shader "YarnSortCraze/IceShell"
         _SweepPeriod ("Sweep Period", Float) = 3.4
         _SweepDuration ("Sweep Duration", Float) = 0.9
         _SweepWidth ("Sweep Width", Range(0.01, 0.5)) = 0.12
+        _Dim ("Dim", Range(0, 1)) = 0
     }
 
     SubShader
@@ -59,6 +60,7 @@ Shader "YarnSortCraze/IceShell"
                 float _SweepPeriod;
                 float _SweepDuration;
                 half _SweepWidth;
+                half _Dim;
             CBUFFER_END
 
             struct Attributes
@@ -108,7 +110,8 @@ Shader "YarnSortCraze/IceShell"
 
                 half sweep = saturate(1 - abs(input.sweep) / _SweepWidth);
                 color.rgb += sweep * sweep * _SweepStrength * mask * 0.6;
-                return Over(color, _GlowColor.rgb, _Glow * _GlowColor.a * mask);
+                color = Over(color, _GlowColor.rgb, _Glow * _GlowColor.a * mask);
+                return half4(color.rgb * (1 - _Dim), color.a);
             }
             ENDHLSL
         }

@@ -44,6 +44,7 @@ namespace YarnSortCraze
 
         private void PlayFx()
         {
+            AudioManager.Sfx(AudioKeys.BOX_OPEN);
             SimplePool2.Spawn(Config.boxOpenFx, fxPoint.position, fxPoint.rotation).PlayPooled();
         }
 

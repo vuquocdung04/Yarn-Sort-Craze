@@ -8,7 +8,6 @@ namespace YarnSortCraze
     {
         [SerializeField] private TMP_Text txtLevel;
         [SerializeField] private TMP_Text txtScore;
-        [SerializeField] private string levelFormat = "Level {0}";
 
         [Header("Progress")]
         [SerializeField] private Image progressFill;
@@ -20,7 +19,7 @@ namespace YarnSortCraze
 
         public void Init(LevelDifficulty difficulty)
         {
-            txtLevel.text = string.Format(levelFormat, GameConfigSO.Instance.CurrentLevel);
+            LocalizedTMP.Bind(txtLevel).SetKey(LocalizationKeys.UI_LEVEL, GameConfigSO.Instance.CurrentLevel);
             progressFill.sprite = GetFill(difficulty);
             SetScore(0);
             SetProgress(0f);

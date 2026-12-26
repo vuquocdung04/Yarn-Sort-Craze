@@ -39,6 +39,8 @@ public static class LocalizationManager
         }
     }
 
+    public static bool IsRightToLeft => IsRightToLeftLanguage(Language);
+
     public static bool HasUserChoice => GamePrefs.Has(StringHelper.LANGUAGE);
 
     public static SystemLanguage DeviceLanguage
@@ -121,6 +123,8 @@ public static class LocalizationManager
         EnsureLoaded();
         return !string.IsNullOrEmpty(targetLanguage) && data.texts.ContainsKey(targetLanguage);
     }
+
+    public static bool IsRightToLeftLanguage(string targetLanguage) => targetLanguage == nameof(SystemLanguage.Arabic);
 
     public static void SetLanguage(string targetLanguage)
     {
